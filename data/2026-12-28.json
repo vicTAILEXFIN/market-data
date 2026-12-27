@@ -1,0 +1,3518 @@
+{
+ "generated_at_utc": "2026-12-27T22:15:48Z",
+ "taipei_date": "2026-12-28",
+ "indices": {
+  "^DJI": {
+   "name": "道瓊工業指數",
+   "date": "2026-12-24",
+   "close": 50539.15,
+   "prev_date": "2026-12-23",
+   "prev_close": 50106.46,
+   "chg": 432.69,
+   "pct": 0.86
+  },
+  "^GSPC": {
+   "name": "標準普爾500指數",
+   "date": "2026-12-24",
+   "close": 7430.93,
+   "prev_date": "2026-12-23",
+   "prev_close": 7378.44,
+   "chg": 52.49,
+   "pct": 0.71
+  },
+  "^IXIC": {
+   "name": "那斯達克綜合指數",
+   "date": "2026-12-24",
+   "close": 25187.15,
+   "prev_date": "2026-12-23",
+   "prev_close": 25028.96,
+   "chg": 158.19,
+   "pct": 0.63
+  },
+  "^SOX": {
+   "name": "費城半導體指數",
+   "date": "2026-12-24",
+   "close": 9743.25,
+   "prev_date": "2026-12-23",
+   "prev_close": 9831.27,
+   "chg": -88.02,
+   "pct": -0.9
+  },
+  "^N225": {
+   "name": "日經225指數",
+   "date": "2026-12-25",
+   "close": 60245.04,
+   "prev_date": "2026-12-24",
+   "prev_close": 60615.39,
+   "chg": -370.35,
+   "pct": -0.61
+  },
+  "^KS11": {
+   "name": "韓國綜合股價指數",
+   "date": "2026-12-24",
+   "close": 5246.43,
+   "prev_date": "2026-12-23",
+   "prev_close": 5223.44,
+   "chg": 22.99,
+   "pct": 0.44
+  },
+  "^TWII": {
+   "name": "台灣加權指數",
+   "date": "2026-12-24",
+   "close": 38040.02,
+   "prev_close": 37271.13,
+   "chg": 768.89,
+   "pct": 2.06,
+   "source": "twse_mi_index",
+   "prev_date": "2026-12-23"
+  }
+ },
+ "ust10y": {
+  "date": "2026-12-24",
+  "yield": 5.04,
+  "bp": 1,
+  "source": "treasury"
+ },
+ "sse": {
+  "name": "上證綜合",
+  "date": "2026-12-25",
+  "close": 3557.74,
+  "prev_date": "2026-12-24",
+  "prev_close": 3583.72,
+  "chg": -25.99,
+  "pct": -0.73
+ },
+ "ust_curve": {
+  "date": "2026-12-24",
+  "prev_date": "2026-12-23",
+  "source": "treasury",
+  "y2": {
+   "yield": 4.85,
+   "bp": -1
+  },
+  "y10": {
+   "yield": 5.04,
+   "bp": 1
+  },
+  "y30": {
+   "yield": 5.43,
+   "bp": 1
+  }
+ },
+ "stocks": {
+  "AAPL": {
+   "date": "2026-12-24",
+   "close": 345.67,
+   "pct": 0.95
+  },
+  "MSFT": {
+   "date": "2026-12-24",
+   "close": 466.63,
+   "pct": 1.4
+  },
+  "NVDA": {
+   "date": "2026-12-24",
+   "close": 141.83,
+   "pct": 0.72
+  },
+  "AMZN": {
+   "date": "2026-12-24",
+   "close": 274.21,
+   "pct": 0.35
+  },
+  "GOOGL": {
+   "date": "2026-12-24",
+   "close": 292.91,
+   "pct": 1.21
+  },
+  "META": {
+   "date": "2026-12-24",
+   "close": 736.89,
+   "pct": 0.91
+  },
+  "AVGO": {
+   "date": "2026-12-24",
+   "close": 398.38,
+   "pct": -0.32
+  },
+  "GS": {
+   "date": "2026-12-24",
+   "close": 819.19,
+   "pct": 0.44
+  },
+  "CAT": {
+   "date": "2026-12-24",
+   "close": 588.78,
+   "pct": 0.41
+  },
+  "MU": {
+   "date": "2026-12-24",
+   "close": 760.19,
+   "pct": -1.41
+  },
+  "INTC": {
+   "date": "2026-12-24",
+   "close": 57.07,
+   "pct": -1.6
+  },
+  "AMD": {
+   "date": "2026-12-24",
+   "close": 481.1,
+   "pct": -1.34
+  },
+  "TSM": {
+   "date": "2026-12-24",
+   "close": 348.11,
+   "pct": -0.5
+  },
+  "2330.TW": {
+   "date": "2026-12-24",
+   "close": 2120.0,
+   "pct": 2.66
+  },
+  "2317.TW": {
+   "date": "2026-12-24",
+   "close": 225.0,
+   "pct": 2.51
+  },
+  "2454.TW": {
+   "date": "2026-12-24",
+   "close": 3515.0,
+   "pct": 0.14
+  },
+  "2308.TW": {
+   "date": "2026-12-24",
+   "close": 1035.0,
+   "pct": 4.55
+  },
+  "005930.KS": {
+   "date": "2026-12-24",
+   "close": 183700.0,
+   "pct": 1.6
+  },
+  "000660.KS": {
+   "date": "2026-12-24",
+   "close": 1178000.0,
+   "pct": 0.08
+  },
+  "373220.KS": {
+   "date": "2026-12-24",
+   "close": 338500.0,
+   "pct": -3.15
+  },
+  "9983.T": {
+   "date": "2026-12-25",
+   "close": 76420.0,
+   "pct": 0.49
+  },
+  "8035.T": {
+   "date": "2026-12-25",
+   "close": 8022.0,
+   "pct": -1.75
+  },
+  "6857.T": {
+   "date": "2026-12-25",
+   "close": 26625.0,
+   "pct": -2.2
+  },
+  "9984.T": {
+   "date": "2026-12-25",
+   "close": 4439.0,
+   "pct": -1.73
+  }
+ },
+ "macro": {
+  "TWD=X": {
+   "name": "美元兌新台幣",
+   "date": "2026-12-25",
+   "close": 32.98,
+   "prev_date": "2026-12-24",
+   "prev_close": 33.015,
+   "chg": -0.035,
+   "pct": -0.11,
+   "method": "30m參考K棒"
+  },
+  "JPY=X": {
+   "name": "美元兌日圓",
+   "date": "2026-12-24",
+   "close": 161.95,
+   "prev_date": "2026-12-23",
+   "prev_close": 161.79,
+   "chg": 0.16,
+   "pct": 0.1,
+   "method": "30m參考K棒"
+  },
+  "BZ=F": {
+   "name": "布蘭特原油",
+   "date": "2026-12-23",
+   "close": 88.44,
+   "prev_date": "2026-12-22",
+   "prev_close": 93.9,
+   "chg": -5.46,
+   "pct": -5.81,
+   "method": "30m參考K棒＋已結算日K前收"
+  },
+  "GC=F": {
+   "name": "黃金（COMEX近月期貨）",
+   "date": "2026-12-23",
+   "close": 3618.1,
+   "prev_date": "2026-12-22",
+   "prev_close": 3607.3,
+   "chg": 10.8,
+   "pct": 0.3,
+   "method": "30m參考K棒＋已結算日K前收"
+  },
+  "DX-Y.NYB": {
+   "name": "美元指數",
+   "date": "2026-12-23",
+   "close": 106.33,
+   "prev_date": "2026-12-22",
+   "prev_close": 106.13,
+   "chg": 0.2,
+   "pct": 0.19,
+   "method": "30m參考K棒"
+  }
+ },
+ "fedwatch": {
+  "meeting": "01/27",
+  "range": "4.00%–4.25%",
+  "asof": "12/24",
+  "rows": [
+   [
+    "最新",
+    0.0,
+    14.0,
+    86.0,
+    0.0
+   ],
+   [
+    "1天前",
+    0.0,
+    14.0,
+    86.0,
+    0.0
+   ],
+   [
+    "1週前",
+    0.0,
+    16.0,
+    84.0,
+    0.0
+   ],
+   [
+    "1個月前",
+    0.0,
+    0.0,
+    33.0,
+    67.0
+   ]
+  ],
+  "source": "computed_from_ZQ",
+  "effr": 4.14
+ },
+ "us_macro_fred": [
+  {
+   "name": "非農就業人數變動",
+   "series_id": "PAYEMS",
+   "units": "chg",
+   "mode": "diff_k",
+   "release_id": 50,
+   "release": "Employment Situation",
+   "last_updated": "2026-12-04 07:50:38-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": -6.0,
+   "actual": "−0.6萬",
+   "prev_period": "2026年10月",
+   "prev": 144.0,
+   "prev_display": "+14.4萬",
+   "chg_vs_prev": "−15.0萬",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "失業率",
+   "series_id": "UNRATE",
+   "units": "lin",
+   "mode": "level",
+   "release_id": 50,
+   "release": "Employment Situation",
+   "last_updated": "2026-12-04 07:50:37-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 4.0,
+   "actual": "4.0%",
+   "prev_period": "2026年10月",
+   "prev": 4.1,
+   "prev_display": "4.1%",
+   "chg_vs_prev": "−0.1個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "平均時薪月增率",
+   "series_id": "CES0500000003",
+   "units": "pch",
+   "mode": "mom",
+   "release_id": 50,
+   "release": "Employment Situation",
+   "last_updated": "2026-12-04 07:50:12-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 0.2104,
+   "actual": "0.2%",
+   "prev_period": "2026年10月",
+   "prev": 0.3696,
+   "prev_display": "0.4%",
+   "chg_vs_prev": "−0.2個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "平均時薪年增率",
+   "series_id": "CES0500000003",
+   "units": "pc1",
+   "mode": "yoy",
+   "release_id": 50,
+   "release": "Employment Situation",
+   "last_updated": "2026-12-04 07:50:12-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 2.973,
+   "actual": "3.0%",
+   "prev_period": "2026年10月",
+   "prev": 3.175,
+   "prev_display": "3.2%",
+   "chg_vs_prev": "−0.2個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "CPI月增率",
+   "series_id": "CPIAUCSL",
+   "units": "pch",
+   "mode": "mom",
+   "release_id": 10,
+   "release": "Consumer Price Index",
+   "last_updated": "2026-12-10 08:03:39-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": -0.083,
+   "actual": "-0.1%",
+   "prev_period": "2026年10月",
+   "prev": 0.3503,
+   "prev_display": "0.4%",
+   "chg_vs_prev": "−0.4個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "CPI年增率",
+   "series_id": "CPIAUCSL",
+   "units": "pc1",
+   "mode": "yoy",
+   "release_id": 10,
+   "release": "Consumer Price Index",
+   "last_updated": "2026-12-10 08:03:39-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 3.7325,
+   "actual": "3.7%",
+   "prev_period": "2026年9月",
+   "prev": 3.7172,
+   "prev_display": "3.7%",
+   "chg_vs_prev": "0.0個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "核心CPI月增率",
+   "series_id": "CPILFESL",
+   "units": "pch",
+   "mode": "mom",
+   "release_id": 10,
+   "release": "Consumer Price Index",
+   "last_updated": "2026-12-10 08:04:16-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 0.2448,
+   "actual": "0.2%",
+   "prev_period": "2026年10月",
+   "prev": 0.2963,
+   "prev_display": "0.3%",
+   "chg_vs_prev": "−0.1個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "核心CPI年增率",
+   "series_id": "CPILFESL",
+   "units": "pc1",
+   "mode": "yoy",
+   "release_id": 10,
+   "release": "Consumer Price Index",
+   "last_updated": "2026-12-10 08:04:16-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 2.9268,
+   "actual": "2.9%",
+   "prev_period": "2026年9月",
+   "prev": 2.5658,
+   "prev_display": "2.6%",
+   "chg_vs_prev": "+0.4個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "PPI月增率",
+   "series_id": "PPIFIS",
+   "units": "pch",
+   "mode": "mom",
+   "release_id": 46,
+   "release": "Producer Price Index",
+   "last_updated": "2026-12-15 09:10:42-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": -0.125,
+   "actual": "-0.1%",
+   "prev_period": "2026年10月",
+   "prev": 0.087,
+   "prev_display": "0.1%",
+   "chg_vs_prev": "−0.2個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "PPI年增率",
+   "series_id": "PPIFIS",
+   "units": "pc1",
+   "mode": "yoy",
+   "release_id": 46,
+   "release": "Producer Price Index",
+   "last_updated": "2026-12-15 09:10:42-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 5.7443,
+   "actual": "5.7%",
+   "prev_period": "2026年10月",
+   "prev": 6.3095,
+   "prev_display": "6.3%",
+   "chg_vs_prev": "−0.6個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "PCE物價年增率",
+   "series_id": "PCEPI",
+   "units": "pc1",
+   "mode": "yoy",
+   "release_id": 54,
+   "release": "Personal Income and Outlays",
+   "last_updated": "2026-12-23 07:42:33-06",
+   "release_date": "2026-12-23",
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 3.7502,
+   "actual": "3.8%",
+   "prev_period": "2026年10月",
+   "prev": 3.8994,
+   "prev_display": "3.9%",
+   "chg_vs_prev": "−0.1個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "核心PCE物價月增率",
+   "series_id": "PCEPILFE",
+   "units": "pch",
+   "mode": "mom",
+   "release_id": 54,
+   "release": "Personal Income and Outlays",
+   "last_updated": "2026-12-23 07:42:35-06",
+   "release_date": "2026-12-23",
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 0.2458,
+   "actual": "0.2%",
+   "prev_period": "2026年10月",
+   "prev": 0.313,
+   "prev_display": "0.3%",
+   "chg_vs_prev": "−0.1個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "核心PCE物價年增率",
+   "series_id": "PCEPILFE",
+   "units": "pc1",
+   "mode": "yoy",
+   "release_id": 54,
+   "release": "Personal Income and Outlays",
+   "last_updated": "2026-12-23 07:42:35-06",
+   "release_date": "2026-12-23",
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 3.4131,
+   "actual": "3.4%",
+   "prev_period": "2026年10月",
+   "prev": 3.3201,
+   "prev_display": "3.3%",
+   "chg_vs_prev": "+0.1個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "零售銷售月增率",
+   "series_id": "RSAFS",
+   "units": "pch",
+   "mode": "mom",
+   "release_id": 9,
+   "release": "Advance Monthly Sales for Retail and Food Services",
+   "last_updated": "2026-12-16 07:37:29-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 0.006,
+   "actual": "0.0%",
+   "prev_period": "2026年10月",
+   "prev": 0.2867,
+   "prev_display": "0.3%",
+   "chg_vs_prev": "−0.3個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "實質GDP季增年率",
+   "series_id": "A191RL1Q225SBEA",
+   "units": "lin",
+   "mode": "level",
+   "release_id": 53,
+   "release": "Gross Domestic Product",
+   "last_updated": "2026-11-25 07:55:45-06",
+   "release_date": "2026-12-23",
+   "period": "2026Q3",
+   "period_date": "2026-07-01",
+   "value": 4.3,
+   "actual": "4.3%",
+   "prev_period": "2026Q2",
+   "prev": 2.2,
+   "prev_display": "2.2%",
+   "chg_vs_prev": "+2.1個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "初領失業金人數",
+   "series_id": "ICSA",
+   "units": "lin",
+   "mode": "level",
+   "release_id": 180,
+   "release": "Unemployment Insurance Weekly Claims Report",
+   "last_updated": "2026-12-24 07:34:32-06",
+   "release_date": "2026-12-24",
+   "period": "12/19當週",
+   "period_date": "2026-12-19",
+   "value": 181000.0,
+   "actual": "18.1萬",
+   "prev_period": "12/12當週",
+   "prev": 181000.0,
+   "prev_display": "18.1萬",
+   "chg_vs_prev": "0.0萬",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "JOLTS職缺數",
+   "series_id": "JTSJOL",
+   "units": "lin",
+   "mode": "level_k",
+   "release_id": 192,
+   "release": "Job Openings and Labor Turnover Survey",
+   "last_updated": "2026-12-01 09:10:42-06",
+   "release_date": null,
+   "period": "2026年10月",
+   "period_date": "2026-10-01",
+   "value": 7739.0,
+   "actual": "773.9萬",
+   "prev_period": "2026年9月",
+   "prev": 7525.0,
+   "prev_display": "752.5萬",
+   "chg_vs_prev": "+21.4萬",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "工業生產月增率",
+   "series_id": "INDPRO",
+   "units": "pch",
+   "mode": "mom",
+   "release_id": 13,
+   "release": "G.17 Industrial Production and Capacity Utilization",
+   "last_updated": "2026-12-16 08:21:09-06",
+   "release_date": null,
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": -0.1221,
+   "actual": "-0.1%",
+   "prev_period": "2026年10月",
+   "prev": -0.3911,
+   "prev_display": "-0.4%",
+   "chg_vs_prev": "+0.3個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "新屋開工（年化）",
+   "series_id": "HOUST",
+   "units": "lin",
+   "mode": "level_k",
+   "release_id": 27,
+   "release": "New Residential Construction",
+   "last_updated": "2026-12-17 07:33:32-06",
+   "release_date": "2026-12-23",
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": 1191.0,
+   "actual": "119.1萬",
+   "prev_period": "2026年10月",
+   "prev": 1282.0,
+   "prev_display": "128.2萬",
+   "chg_vs_prev": "−9.1萬",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "耐久財訂單月增率",
+   "series_id": "DGORDER",
+   "units": "pch",
+   "mode": "mom",
+   "release_id": 95,
+   "release": "Manufacturer's Shipments, Inventories, and Orders (M3) Survey",
+   "last_updated": "2026-12-23 07:34:15-06",
+   "release_date": "2026-12-23",
+   "period": "2026年11月",
+   "period_date": "2026-11-01",
+   "value": -1.6421,
+   "actual": "-1.6%",
+   "prev_period": "2026年10月",
+   "prev": 0.0668,
+   "prev_display": "0.1%",
+   "chg_vs_prev": "−1.7個百分點",
+   "released_prev_us_day": false
+  },
+  {
+   "name": "非農生產力年增率",
+   "series_id": "OPHNFB",
+   "units": "pc1",
+   "mode": "yoy",
+   "release_id": 47,
+   "release": "Productivity and Costs",
+   "last_updated": "2026-12-08 07:38:53-06",
+   "release_date": null,
+   "period": "2026Q3",
+   "period_date": "2026-07-01",
+   "value": 2.3882,
+   "actual": "2.4%",
+   "prev_period": "2026Q2",
+   "prev": 2.2867,
+   "prev_display": "2.3%",
+   "chg_vs_prev": "+0.1個百分點",
+   "released_prev_us_day": false
+  }
+ ],
+ "us_calendar": [
+  {
+   "event": "美國初領失業金人數",
+   "taipei": "12/31 21:30",
+   "us_date": "2026-12-31",
+   "et": "08:30",
+   "release": "Unemployment Insurance Weekly Claims Report",
+   "metrics": [
+    "初領失業金人數"
+   ]
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "韓國綜合股價指數 最新收盤日 2026-12-24 早於預期 2026-12-25（休市或資料延遲）"
+ ],
+ "market_status": {
+  "ref_date": "2026-12-25",
+  "US": {
+   "open": false,
+   "holiday": "聖誕節"
+  },
+  "TW": {
+   "open": false,
+   "holiday": "行憲紀念日"
+  },
+  "JP": {
+   "open": true,
+   "holiday": null
+  },
+  "KR": {
+   "open": false,
+   "holiday": "韓國國定假日"
+  },
+  "CN": {
+   "open": true,
+   "holiday": null
+  },
+  "US_BOND": {
+   "open": false,
+   "holiday": "聖誕節"
+  }
+ },
+ "twd_official": {
+  "name": "美元兌新台幣",
+  "date": "2026-12-24",
+  "close": 33.043,
+  "prev_date": "2026-12-23",
+  "prev_close": 33.096,
+  "chg": -0.053,
+  "pct": -0.16,
+  "source": "cbc_taipeiforex_close"
+ },
+ "ust_auctions": {
+  "upcoming": [
+   {
+    "term": "2-Year",
+    "type": "Note",
+    "auction_date_et": "2026-12-28",
+    "taipei_time": "12/29 00:30",
+    "offering_bn": 69.0,
+    "reopening": false
+   },
+   {
+    "term": "5-Year",
+    "type": "Note",
+    "auction_date_et": "2026-12-28",
+    "taipei_time": "12/29 02:00",
+    "offering_bn": 70.0,
+    "reopening": false
+   },
+   {
+    "term": "7-Year",
+    "type": "Note",
+    "auction_date_et": "2026-12-29",
+    "taipei_time": "12/30 02:00",
+    "offering_bn": 44.0,
+    "reopening": false
+   }
+  ],
+  "results": [
+   {
+    "term": "4-Year 10-Month",
+    "type": "Note",
+    "auction_date_et": "2026-12-23",
+    "taipei_time": "12/24 02:00",
+    "offering_bn": 24.0,
+    "reopening": true,
+    "high_yield": 2.712,
+    "bid_to_cover": 2.62
+   },
+   {
+    "term": "19-Year 11-Month",
+    "type": "Bond",
+    "auction_date_et": "2026-12-22",
+    "taipei_time": "12/23 02:00",
+    "offering_bn": 13.0,
+    "reopening": true,
+    "high_yield": 5.44,
+    "bid_to_cover": 2.8
+   }
+  ]
+ },
+ "tw_institutional": {
+  "date": "2026-12-24",
+  "unit": "億元",
+  "foreign": 253.0,
+  "trust": -49.9,
+  "dealer": 20.69,
+  "total": 223.79
+ },
+ "taifex_foreign_tx": {
+  "date": "2026-12-24",
+  "contract": "臺股期貨",
+  "foreign_net_oi": -99484,
+  "header": "多空未平倉口數淨額",
+  "prev_date": "2026-12-23",
+  "prev_net_oi": -98603
+ },
+ "tw_chips": {
+  "date": "2026-12-24",
+  "unit": "億元",
+  "foreign_streak": 2,
+  "trust_streak": -3,
+  "foreign_sell_top": [
+   {
+    "sym": "2408",
+    "name": "南亞科",
+    "lots": -9941,
+    "amt": -26.84
+   },
+   {
+    "sym": "6669",
+    "name": "緯穎",
+    "lots": -1574,
+    "amt": -26.36
+   },
+   {
+    "sym": "6505",
+    "name": "台塑化",
+    "lots": -24194,
+    "amt": -18.53
+   }
+  ],
+  "foreign_buy_top": [
+   {
+    "sym": "2891",
+    "name": "中信金",
+    "lots": 120089,
+    "amt": 67.73
+   },
+   {
+    "sym": "2330",
+    "name": "台積電",
+    "lots": 3015,
+    "amt": 63.91
+   },
+   {
+    "sym": "2880",
+    "name": "華南金",
+    "lots": 127256,
+    "amt": 46.64
+   }
+  ],
+  "trust_buy_top": [
+   {
+    "sym": "6669",
+    "name": "緯穎",
+    "lots": 3923,
+    "amt": 65.7
+   },
+   {
+    "sym": "2382",
+    "name": "廣達",
+    "lots": 13246,
+    "amt": 39.21
+   },
+   {
+    "sym": "2317",
+    "name": "鴻海",
+    "lots": 12528,
+    "amt": 28.19
+   }
+  ],
+  "trust_sell_top": [
+   {
+    "sym": "2891",
+    "name": "中信金",
+    "lots": -138133,
+    "amt": -77.91
+   },
+   {
+    "sym": "2880",
+    "name": "華南金",
+    "lots": -121672,
+    "amt": -44.59
+   },
+   {
+    "sym": "1303",
+    "name": "南亞",
+    "lots": -23699,
+    "amt": -43.49
+   }
+  ],
+  "tsmc": {
+   "foreign_lots": 3015,
+   "foreign_amt": 63.91,
+   "trust_lots": 134,
+   "foreign_streak": 1
+  },
+  "tx_foreign_net_oi": -99484,
+  "tx_prev_net_oi": -98603,
+  "tx_chg": -881
+ },
+ "preopen": {
+  "TSM": {
+   "name": "台積電ADR",
+   "date": "2026-12-24",
+   "close": 348.11,
+   "prev_date": "2026-12-23",
+   "prev_close": 349.85,
+   "chg": -1.74,
+   "pct": -0.5
+  },
+  "NKD=F": {
+   "name": "日經期貨（CME）",
+   "date": "2026-12-24",
+   "close": 60910.0,
+   "prev_date": "2026-12-23",
+   "prev_close": 61175.0,
+   "chg": -265.0,
+   "pct": -0.43
+  },
+  "TXF_NIGHT": {
+   "name": "台指期夜盤",
+   "contract": "202701",
+   "trade_date": "2026-12-28",
+   "last": 37988.0,
+   "chg": -299.0,
+   "pct": -0.78,
+   "volume": null,
+   "note": "最後成交價，較前一日一般交易時段結算價"
+  }
+ },
+ "contributors": {
+  "^DJI": {
+   "date": "2026-12-24",
+   "method": "price_weighted_divisor",
+   "divisor": 0.168248,
+   "n": 30,
+   "excluded_stale": [],
+   "index_chg": 432.69,
+   "implied_chg": 432.68,
+   "top_up": [
+    {
+     "sym": "V",
+     "name": "Visa",
+     "pct": 1.51,
+     "pts": 39.52
+    },
+    {
+     "sym": "MSFT",
+     "name": "微軟",
+     "pct": 1.4,
+     "pts": 38.16
+    },
+    {
+     "sym": "IBM",
+     "name": "IBM",
+     "pct": 1.59,
+     "pts": 26.45
+    },
+    {
+     "sym": "AXP",
+     "name": "美國運通",
+     "pct": 1.36,
+     "pts": 24.49
+    },
+    {
+     "sym": "UNH",
+     "name": "聯合健康",
+     "pct": 1.17,
+     "pts": 24.01
+    }
+   ],
+   "top_down": []
+  },
+  "^TWII": {
+   "date": "2026-12-24",
+   "method": "cap_weighted_issued_shares",
+   "n": 1092,
+   "index_chg": 768.89,
+   "implied_chg": 765.98,
+   "top_up": [
+    {
+     "sym": "2330",
+     "name": "台積電",
+     "pct": 2.66,
+     "pts": 434.43,
+     "weight": 43.76
+    },
+    {
+     "sym": "2308",
+     "name": "台達電",
+     "pct": 4.55,
+     "pts": 35.6,
+     "weight": 2.1
+    },
+    {
+     "sym": "3017",
+     "name": "奇鋐",
+     "pct": 9.93,
+     "pts": 25.23,
+     "weight": 0.68
+    },
+    {
+     "sym": "2317",
+     "name": "鴻海",
+     "pct": 2.51,
+     "pts": 23.58,
+     "weight": 2.52
+    },
+    {
+     "sym": "6669",
+     "name": "緯穎",
+     "pct": 8.41,
+     "pts": 23.13,
+     "weight": 0.74
+    }
+   ],
+   "top_down": [
+    {
+     "sym": "2408",
+     "name": "南亞科",
+     "pct": -2.35,
+     "pts": -6.83,
+     "weight": 0.78
+    },
+    {
+     "sym": "2881",
+     "name": "富邦金",
+     "pct": -0.8,
+     "pts": -4.27,
+     "weight": 1.44
+    },
+    {
+     "sym": "2379",
+     "name": "瑞昱",
+     "pct": -3.04,
+     "pts": -4.08,
+     "weight": 0.36
+    },
+    {
+     "sym": "2344",
+     "name": "華邦電",
+     "pct": -1.9,
+     "pts": -2.73,
+     "weight": 0.39
+    },
+    {
+     "sym": "3661",
+     "name": "世芯-KY",
+     "pct": -1.79,
+     "pts": -1.97,
+     "weight": 0.3
+    }
+   ],
+   "top_weights": [
+    {
+     "sym": "2330",
+     "name": "台積電",
+     "weight": 43.76
+    },
+    {
+     "sym": "2454",
+     "name": "聯發科",
+     "weight": 4.6
+    },
+    {
+     "sym": "2317",
+     "name": "鴻海",
+     "weight": 2.52
+    },
+    {
+     "sym": "2308",
+     "name": "台達電",
+     "weight": 2.1
+    },
+    {
+     "sym": "3711",
+     "name": "日月光投控",
+     "weight": 1.82
+    },
+    {
+     "sym": "2881",
+     "name": "富邦金",
+     "weight": 1.44
+    },
+    {
+     "sym": "1303",
+     "name": "南亞",
+     "weight": 1.19
+    },
+    {
+     "sym": "2882",
+     "name": "國泰金",
+     "weight": 1.13
+    },
+    {
+     "sym": "2412",
+     "name": "中華電",
+     "weight": 1.07
+    },
+    {
+     "sym": "2382",
+     "name": "廣達",
+     "weight": 0.97
+    }
+   ]
+  }
+ },
+ "corp_events": {
+  "window": [
+   "2026-12-21",
+   "2027-01-11"
+  ],
+  "events": [],
+  "note": "台股法說會日期來自證交所重大訊息（只在公告當天出現，排程須當天寫入資料庫）；台股不採用 Yahoo 財報日"
+ },
+ "watch_news": [
+  {
+   "company": "輝達",
+   "sym": "NVDA",
+   "country": "美國",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware",
+     "source": "Tom's Hardware",
+     "pub_utc": "2026-12-27T14:00Z",
+     "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "博通",
+   "sym": "AVGO",
+   "country": "美國",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Broadcom Stock Price Forecast: Marvell’s Acquisition of Lumentum May Threaten Its Lead in AI Optical Communications - TradingKey",
+     "source": "TradingKey",
+     "pub_utc": "2026-12-27T14:45Z",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM3phRG4tWTJYclJheFltYzVRal9qaGRYVlNSUGFjMnMwaFJ3Y0VnOFhkak9CZWJGXzhQQ3pDeGNmSVp5eWhMTk5kQm5RaWNPblBxMFZEY1p1VzlNVThOXzZBbXhKUDctaTFsRlFwbHpfaER5Tm9ZTDhRMXBrZlV2anBvYXdtRmNIcXdoeE1JZkpYaVBGM1hSV3pWLUswNzNWUTRZWnVFeUJxV2RXa2Fjd0FyMkx5a2d4LUF0OS0wbDhUVW5COHNtdDVDZnBGS2diUHhhOENvd215UHpNRExGd0E1blcwbDFU?oc=5"
+    },
+    {
+     "title": "Broadcom: Sideways for Nearly Two Months After Earnings, Is Now a Buying Opportunity? - TradingKey",
+     "source": "TradingKey",
+     "pub_utc": "2026-12-27T10:04Z",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5relA1QnNfRGxaRU1MUmxFc3gzRW42R0x5dVZNVXh3cjN1ODN3OGt0OG04Ym5NVXRiNExVX3RKbndIM3JqcHVVMGRMUTZvczc1Mkh4TFhNSDlEemQxMEp0X1ZDcDM4MGtPOTZoaDlJTlZXZw?oc=5"
+    },
+    {
+     "title": "Broadcom Earnings Date 2027: No Date Yet; Was March 4, 2026 - FourWeekMBA",
+     "source": "FourWeekMBA",
+     "pub_utc": "2026-12-26T20:21Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tYkZwVGxOYzdKVnFtbjFxWVIzdUZtQ0J5ejZ0ZFNpZGZIc2gxaXpLdlctd19QOE1ERjRmUWdnb1ZsU3paTWtsVGw5aEEyeVRlY1dnQ1lZenpaNGc?oc=5"
+    },
+    {
+     "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock? - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "pub_utc": "2026-12-26T17:52Z",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcGo1R1RfRS1IT05PalpWcG9kVEl6Nlk3RnJTbGlCdWJsTlVibUdJc1EzNTdHSXBUVW0zOC1ZaC1UeG9YNXE5ZmhMbG1NMjlubnh5T0NHMFNTc1lPcXpsNzVLT2RReU84cUR6LTR4WjcyUk1aXzVvbEpkTVl1NEQ3T2E3OC1XWTFtQzgtWkF3bEZ5bHJmYWFmNVVwYnVmYjZNMWFxU0J0TGt6VzJHMjFOVkREMGxQS3cwOThhTmRUZGM0eTJvM1FWWjhvTFNPai1CRFdhUGVQX1VyQ29RcTFGUHpnMDhhUQ?oc=5"
+    },
+    {
+     "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock? - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-26T17:50Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGRBdndrSnJ4SW9nLWhLUWRabUR4enNmZXdYSUVncThhbm5rbUJKOER6YUVSVURxNHVobkRYamsxUmkxcFFjRE9tcFhENmlObDlkYVVLeTZfa2VSRlNGMVJyUmFaQnVHV2tjWXFfQ2RheFY4a1NWZkFqQXJUeVYwTGZYSHJiUjdXeEhJMWI3bWY4NEhxZlUzWERObGpUemZzdjd6bw?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "英特爾",
+   "sym": "INTC",
+   "country": "美國",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Intel Shares Face Worst Quarter Since 1980 After Forecast Miss - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "pub_utc": "2026-12-27T19:23Z",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TRHlmZm9FZHhMMnZqR0liWUlQTjNESU1RSlFFeVZDZ1lkTmxoNVhpMUNhS2ZxOFVVV2RBaVVXRjFjOWMtREx0NmJTcVpSREtFWGpJMnVpS2VVUVpiVTBfUW5ZRXVhdTQ?oc=5"
+    },
+    {
+     "title": "Is It Better to Buy Intel Stock Before or After Its Next Earnings Report? - The Motley Fool",
+     "source": "The Motley Fool",
+     "pub_utc": "2026-12-27T17:21Z",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcGF4LS0zRTdmekxMcmFVM25fMDc1RnlWTnpQYWh6TWpsNDR2RkdGaXlvUmk3R3RvQjZPSE12OE1DZzJ6YU9pWEtqcDJydENYaHdhUUg3QXNCbEFCVWlLQ0FWUjBwV2xMY1dpdEZuMHVOcFM1SmNWRHBGeXhBUXpDLWllVmRscXhLRTA2WGRCX0Z6M0hzMEVTUDRqOTh6YmlWcmtrYWVVN3ltZ0xqRi1mTGZIeHcydw?oc=5"
+    },
+    {
+     "title": "Intel Stock Is Having Its Worst Quarter Since at Least 1980 - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "pub_utc": "2026-12-26T14:37Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRW5qRnBmM05hUFVGOHBidGIzdnJGd0xzZHBwTC14MkFkaDBSdXl4Z3lrV3ZIa1FReDkwbHYyVXN6VUZQVjV3S0kyOXRCWkNHdS1xZ0lhVlYxUWhueE1LcS1TTVNDUEVoRDBzLWFJLUVlNTdyalV5QlRram15cUlfT09xdFR6TW50RWxqa0JtZ0c1M2lYV0t1eE0xX1NqRXBPZG5MYVFR?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "美光",
+   "sym": "MU",
+   "country": "美國",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Micron (MU) Stock $760: 7x Earnings on the 2028 Memory Fear - FinanceFeeds",
+     "source": "FinanceFeeds",
+     "pub_utc": "2026-12-27T19:28Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMUZxM2FmWkh0eGlQWTRiTXVIT0pud2l2VTBTQ2NrcVFuOG5KSmZGREVaRUt3NUZkQWJnSnVUbGlRY3ZGVEpfUW5mSnhTWTE1Wm5rd1Frc3VmYnJZYWMzdkJyanZfR2UzekMyTGNXd0NfUzlFc1hYeXNVNm10dV9pYkZHNklhTS1fdFVmVmttOHFfZ1VFV0p6Zk5QOVJfVEJ1?oc=5"
+    },
+    {
+     "title": "Nvidia and Micron Stocks: 70%+ Earnings Growth in 2027? - Stocks Down Under",
+     "source": "Stocks Down Under",
+     "pub_utc": "2026-12-27T07:38Z",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNa0lQZi1IRGJTckg2c0JoMUNKZmlsQm42N3p6NndwMkFQV0RxVUVwOHppdXh0Qm81N1hRUW5mTzQtREZrYUhZQVJhXzljVEw1T1ZyT2hxMHd4RjB1b1hqUTJNUlJ6MFdfak5na1FwS1JBbW1CWnhLZ3Z4SGl2dw?oc=5"
+    },
+    {
+     "title": "AI Servers Fuel NAND Flash Surge: Top Five Vendors' Q2 Revenue Jumps 77%, Micron Overtakes Kioxia for Third Place - BigGo Finance",
+     "source": "BigGo Finance",
+     "pub_utc": "2026-12-27T04:46Z",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nQnlsNFpRN0F5d1ViQXdVczRaVlFZS1ZHR2g1ay1ib2pkd2RpT0hjQmMyVTAtdEtHamNnRlpmbGlDWm56SEk2Y0lLZ08wV0h4NUoxUm1zY2ZjMS02RGhpbFZlTjJZY2dNcnpIdlM0SVlhbzlrT2c?oc=5"
+    },
+    {
+     "title": "Opinion: Micron Is 2026’s Most Beaten-Down Top-Quality High-Growth Name, Investor Says. The $1,600 Math Only Needs Earnings to Hold - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-26T13:50Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHl1ZWU2bnNRbHkwWVVDTDFCT0dodEt3Z0dEOGFOazV1UEx3X1hDaVF2QVR6SkRjaENwRndFbk0xQXV3QUV1el9wMmc0Z1VlUnFyb05TUnk3a1AtSlVlRnJjQzBoengzTVNOeGZaMUhYc0FaTFh6WjNtTk5TY0FHUVdneTgtUmxHdDl3ZDl4cFZiS05QS0hLUmFJbHE?oc=5"
+    },
+    {
+     "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now - MarketWatch",
+     "source": "MarketWatch",
+     "pub_utc": "2026-12-26T13:01Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Cerebras",
+   "sym": "CBRS",
+   "country": "美國",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech - BeInCrypto",
+     "source": "BeInCrypto",
+     "pub_utc": "2026-12-27T21:53Z",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGUDJNNmxYa0NIR1h3WFVNRVAxV0VRVXB6cWltaUZwRUg0dVEtb3dQQzQzN1AwSjIwM3hQU25TN3JfU3Z0b21YX0FhRl9CMzJaRlo1eHZTZ2FvWm5sRUxrOEloTVlxZWFyd1c0?oc=5"
+    },
+    {
+     "title": "Cerebras Sued Over $6.4 Billion IPO After Short Seller Report - ESG News",
+     "source": "ESG News",
+     "pub_utc": "2026-12-27T17:44Z",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FVUJFU2FRZFZQaWlYeW1KZ25hTVZ4UTNaWVhUaFI2a0JfNlI1ZDhic3F3eHZhYWZfX2NMX0dIMHZ2cml6TE1LRkUtLVBFSXp0Z0lRNVdIMjdkNmNpaVdqdjhFTEtyQQ?oc=5"
+    },
+    {
+     "title": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman - PR Newswire",
+     "source": "PR Newswire",
+     "pub_utc": "2026-12-27T11:45Z",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNczhXa29nR2UxQXJsOUhIQkJyZ2duRUZTUGlENlJnR0Nhc1B6dDBjcWlmaGQ5OFk0NXlEd0Zmd3Jxc0RHOW1qN19NNXQwNHJpc1NHSUZMbEZQRWxjNFNQdW9iRncxNlF2Z09ETHIyLS1aX3pDRzFrdHhzUjRsUTlWamFuSzBJNUQ3YUlmd29ta0p6UlZrLXl6WjUwYWdmT3pPS204Z1pqeTNhd3NqQ1I2UG8td3dqdW1PckF1dGNDWlZHVk12eFoxM0N0UnBYZGMwaS1oTldsM0xwTFg0b0Z3YXdqNXgtVmt1eWFsTFJfZmRnOTJGYzBFTFZFRnRVMGlDcWFNeEVJV204VWRxZEQ0aklzS1Z0TFB3N0pxTXVXeERjSXVzWWNXYk9uZFhpOHZoVmc?oc=5"
+    },
+    {
+     "title": "CBRS INVESTOR NOTICE: Cerebras Systems Inc. Investors with Substantial Losses May Seek to Lead Class Action Lawsuit - TMX Newsfile",
+     "source": "TMX Newsfile",
+     "pub_utc": "2026-12-27T11:30Z",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQ2FQVUpRUEZhTXRDOTNZOFFBclJaSXpxcFQtV2J0NlVLU1hsdWlnNXdOUWxJam1wYVdnMWRhWFZGUHlnaWJ2SVRVN2t5eGIwVmFSZV9oX2xBNVRmbllCLUNLNTFiaGdXamZLTkxWbmNISVBEYk9ETm5mR05NVDh2ZTIzN256VHAtcVRDb21KMk5talU5VHlqVTBDZFQzQ3VneGM5SXJCcEp1ZUdPWWM5YVZ1R0N6WXNBQlpfNGI4amdldU5pYVEyX2NoSFlnWFFsOGxkVnh6OURuUWxVR3FEc3R3UldiZk9jQno3TnR1VTVpRVpWeTdxRC13?oc=5"
+    },
+    {
+     "title": "Lawsuit claims Cerebras's AI chips wear out faster than reported - NewsBytes",
+     "source": "NewsBytes",
+     "pub_utc": "2026-12-27T08:56Z",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX05samYyUmxqSDRTXzlSMXZMU1o0RUZzZm1FZm9lTEZDNUNCMVFseEIyTDBWR2kzWUFDdFVzUG9Za1l6ZHpIMzZxeUhZNjg2b3AyajNaT3lWYjZfQWRFN1Bya1VDSUdXMkNib1RVdFNnTzlfZGdTT09rQXVqeENUelJtNXl4T1UyOUZLaTZPb0I0Wk1QWHFWZHlVbk00akR1aEItR2s3bjR3Y1pJdW5vUFVEZlF4T1RSYUNvbFBmYWM?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "安謀",
+   "sym": "ARM",
+   "country": "美國",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey",
+     "source": "TradingKey",
+     "pub_utc": "2026-12-26T21:35Z",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0VHdW9ZVVg1MmFPaWlyX1lxdUpCN2VuZlVwUzJldE5HNHUwVXU1QjB5UU50cVJTSFl5MTJqYWhxWVRmQklVcWE4US1IZFdfMVhqNGpFN2w5MFU5cFMyVzBYdVdjTUpTRXBMRURPT3UxSHRuQnlOWjNWNWNOMVd0MGNaby1Cdzhzd1ZKSnZkQjBJRF9wVW5QejdEZE1VNkRkTTU0QTk1Q2xicnZLR2NjRHY3SUhNeWRaSW9r?oc=5"
+    },
+    {
+     "title": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-26T15:57Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZzNxLXluSFY3b1IxZUlhcG9nWmR5RkZyMzdPbmdvM0I2ektfd01XRHlJbkY3OTR0T0NvTUg3WjhHVktPUUl5VU5jNnhYZml3ZE13LURsT2lONmd2Qko5anJWZ0tmZjZaMUZiN1B5NG9rZlZPN2Z2SFQzdmc5LS02eEJTcHdNdEhfMGlneXNFdVpEODls?oc=5"
+    },
+    {
+     "title": "Arm Holdings stock: CEO retention package heads to January vote - AD HOC NEWS",
+     "source": "AD HOC NEWS",
+     "pub_utc": "2026-12-26T09:36Z",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEdPWldLbm56eXlzdU9vT0c0c3lDWW5VdjlkVTF3UldDSlJOcDVEektuZUFabkdJUXJzQlgzWmVMaUtUSjlxa3lpelRkd2doTlRSLThvZ2NmNkt5Y2xDdl9KUG9fSDZzcWtjRm02clBOVW50bkxYOExkMDRfM2tkTk5wZVNjMjJOeUw2anI0cFNYaVFkOUNNR3BBcHU2eEl6OWhURjNqbENMWUFZeGVSNm5FNTl0c0ZST3RaNW5oY2hnY1k?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Marvell",
+   "sym": "MRVL",
+   "country": "美國",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Broadcom Stock Price Forecast: Marvell’s Acquisition of Lumentum May Threaten Its Lead in AI Optical Communications - TradingKey",
+     "source": "TradingKey",
+     "pub_utc": "2026-12-27T14:45Z",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM3phRG4tWTJYclJheFltYzVRal9qaGRYVlNSUGFjMnMwaFJ3Y0VnOFhkak9CZWJGXzhQQ3pDeGNmSVp5eWhMTk5kQm5RaWNPblBxMFZEY1p1VzlNVThOXzZBbXhKUDctaTFsRlFwbHpfaER5Tm9ZTDhRMXBrZlV2anBvYXdtRmNIcXdoeE1JZkpYaVBGM1hSV3pWLUswNzNWUTRZWnVFeUJxV2RXa2Fjd0FyMkx5a2d4LUF0OS0wbDhUVW5COHNtdDVDZnBGS2diUHhhOENvd215UHpNRExGd0E1blcwbDFU?oc=5"
+    },
+    {
+     "title": "MRVL Stock Slumps 8% Overnight Despite Strong Earnings: Morningstar Says The AI Bull Case For Marvell Is Far From Over - NewsBreak: Local News & Alerts",
+     "source": "NewsBreak: Local News &amp; Alerts",
+     "pub_utc": "2026-12-26T01:47Z",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPamVYeDZqaGtVc3BheXpFN3JUXzhLa25zTE5CbG9VQXNqMW5JVzRNS2N3OFd6d1VTQ3RuXzNnVnE1aHYxb2dCOUJiMW85UEFNVjF4ZDNHcUpjT3E5X2NReEJDWVdxVTl3d3hoNnlhT29BQjJPRWlEMG9XQjRrZm5id3FkTGxZcm95WGZka2tNbGVSaVRsSmZRbkdrSnhhazhQbF9rZlVHOEFoREkwcU5zbnBsQTJEakxoUFR2WkZPM1Axb1hKTmhqLURJdjNjZFJ2d0pXcHVrV1F2NUl5Mk9BQU9Dd1E0MGg2aUU3NExndGM3bXFYc0xULXc1VkJEamhmSUc2ZjYyREk?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "台積電",
+   "sym": "2330.TW",
+   "country": "台灣",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "【即時新聞】台積電資本支出指引牽動台股！投信揭第四季回檔逾20%後反彈契機！ - CMoney投資網誌",
+     "source": "CMoney投資網誌",
+     "pub_utc": "2026-12-27T13:42Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDJtRU5ieTlOR081dnRDaXlzY0xrbjktVXd2cU1NaG4xSloybnNPLXRneEo0NktSVUd2cGVKQ216YmFmbEE3WWpldkU4UEZyaHB2QnFxbHJuOU9SVzBPYjdfUE1NOWYxdFVqdnE0R3VrV3dtd2JMcFdrSDFPYkNhZG81N2hGZEVjblNtLWpDdE8?oc=5"
+    },
+    {
+     "title": "【即時新聞】台股回檔三成醞釀反彈，台積電資本支出指引成後市破局關鍵！ - CMoney投資網誌",
+     "source": "CMoney投資網誌",
+     "pub_utc": "2026-12-27T11:42Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTW9VZG1Pb3NoTHVLQlQ2Z1JBaEtDQXBxX3dCYUgxekdMUnp5ZW1fNHZOcmV2TkVZbjVYcGI1MHZlX25pNGFTdkRVbHJGRnptZGNzdzRURWZjQmtrV0Jvc1hiVjZoMXFPSHl4bkN6bEIzUXliaktmOXJlZjk0V1F1dktsYVY3NlVrR2JmMTRObkY?oc=5"
+    },
+    {
+     "title": "【「買台積電較辛苦一點」！分析師曝最快獲利時間 短期恐難賺錢】\n問就是買！  （#起啵） - Facebook",
+     "source": "Facebook",
+     "pub_utc": "2026-12-26T23:00Z",
+     "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNR3ZMTmNLNk5mV1dPNUI2eU5ObjBzelRGZEVQYXFnVHFObGdLYXFEV0VnRjVQQXRDODgydkl1Q0Zxc2o0bFpQVUpzM0oyb09odTRiOVk5VU1ZdlJkODMtcHcxZy1xMFNUaC02YzF5ZjY1Qko0MGRDOUNSbk1leE9nUVZRejJJVkhGVDJwNUZqYlhoQ29MVlZaZGFpME5RX1kwNExhWmZNckdpVDliUVZaMEc3T0w4cVdObnNRNjFwWVV6cWZzSHRWb29EaFN3enZuNWtsZmxiQ3RMeXNmNlBoS2pQd2lGWDBDNWF1M0I4eTRLUFRLa1pYZ2plR2gtbnhIQzhFV1JzYm5wejBJQV9OdHJrVzFFNmQ3aVpJY214Z2R1dEtMcGFRaE1VVXNIVzJXMlJTYjlaU2JiWmFwbHhtUnpzT2RFU1FaSXdQWS1jWmdhSy1RWDZMT2puVHhkYTJaR0NVb1VrQUtTME50NGNZR0REX2RPVUd4ZzdzZXRzTGJ5N2M2dGt1TURyVlUyWExwNWNoaDJiQ2xuaU1RMHc3Smxia1BleU1RNHNHSGFoVGU3QVQ5MXBZcktQZi1ocS13Ni1zNHVIQk8yanFUckhhdU5LSl9nVUVoMDh2d2Q4TWw?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "聯發科",
+   "sym": "2454.TW",
+   "country": "台灣",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "AI鏈發威！南亞營收增80%聯發科拓版圖- 股市爆料同學會 - CMoney",
+     "source": "CMoney",
+     "pub_utc": "2026-12-26T16:53Z",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IektVcHY5UW1Xd2EtRE85dUhtMjF0TktzRWVZODBJdHQteDRzN0xVWGc1RWxJSjJvZGZYOFFfY3Z3b0hYMHljbTRuQURQQXZlaTVyb3U4eUE1a3FRdnhjS0xLS2MtZFhnRkh6Q2hkV1M1SlZvTGlYcU13?oc=5"
+    },
+    {
+     "title": "聯發科逆襲、台積電失靈！AI大單點火股價 權王財報創高卻被倒貨 - 聚財網",
+     "source": "聚財網",
+     "pub_utc": "2026-12-26T12:45Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iM3RPb3NyQ0ZnTm9OQXhtZzQ5MElCdHVTNF9PbU9CNWNEc1JOTG1RZW1RRm9nb2t1WTlkMWNVRVYzT0NZY0RpNlRMSU0?oc=5"
+    },
+    {
+     "title": "討論牆 | 抱緊台塑.聯發科 擎邦訂單創新高！ - LINE TODAY",
+     "source": "LINE TODAY",
+     "pub_utc": "2026-12-26T12:41Z",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORkFxV2dKRVBNemlmZFhOLTdWVFV1REdFRFZSX3R2bTFSWWJPU3BxMERLV0IzME9od0NFM0V0VzRpc0dsRUFWdGQxTUU3TFlJc2NYV3ZNRHZJQzRNQmhjRS1qVXk?oc=5"
+    },
+    {
+     "title": "光通訊營收明年拚暴增200%！聯發科小金雞達發連2月營收年增逾5成，EPS估上看23.39元！ - JUKSY 街星",
+     "source": "JUKSY 街星",
+     "pub_utc": "2026-12-26T11:01Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LaFBhVUJrMlVLV2s5WWRJXzBJODFSRTd0ZjlqbEhFWlU0WjFXTnlKRFQxTmxqZE9OOHBtNEFCZi1KdlZKbm5HUXVCSXM?oc=5"
+    },
+    {
+     "title": "抱緊台塑.聯發科 擎邦訂單創新高！ - Yahoo股市",
+     "source": "Yahoo股市",
+     "pub_utc": "2026-12-26T08:44Z",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc0VvRlJ5bDdZYV9DMkJpOGRabWFua01VUHFpMk9oT1V5eE55UlRoZXluR3V3MGJsOFE0dmpCZ0FibXkxLXZlcnB0YWlWa2c2bWk2ZkIwcGx2WGVzdDZkbDRtcHBqeXNQa3p5d2hfSlF0SVo5a3pCQXpSWjlZV05FWjEwWW42c0gyVnlyOHpIanBmakVWMkVVc0xFWVFrMllHcDN4QXdrN2FWcy1VMHp6dkF0c1ZScmpBYnJYVmRiOTY2QTVRTWd6dzMyV2ZBVFFPV054RnJETW5UN0t3bnh2VWtTRm9oaDRJRzUzOUdVT2ZOZDEtS1JRS1J6OFQ0eUtzM0dydHZ3?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "日月光投控",
+   "sym": "3711.TW",
+   "country": "台灣",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "日月光投控11月營收月、年雙增 分析師持續看好後市營運表現 - 經濟日報",
+     "source": "經濟日報",
+     "pub_utc": "2026-12-26T07:13Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tNXZkZHNrVnJDQ3JIblFSWG5JRm5UMWwyS2Z2eHVIajF3eHctU3JZTXpZT21wN2Q1Q3ZLa3U3ODh3cXBJTVVhSFJpZS1ZRWo4Nm5aMUJHamRkQdIBX0FVX3lxTE52Rzc1bjhiOENZNWdoNkZwdnQ1SF9DUEQ0eEhLUEpWMW1nM2dIZkc3TGJlQzRFNWxHeFpyY3hqOUZ0NHIzWWNORlQ5THZGbnFmX2R3MEN5SkZUdHkwUHJz?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "鎧俠",
+   "sym": "285A.T",
+   "country": "日本",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "AI Servers Fuel NAND Flash Surge: Top Five Vendors' Q2 Revenue Jumps 77%, Micron Overtakes Kioxia for Third Place - BigGo Finance",
+     "source": "BigGo Finance",
+     "pub_utc": "2026-12-27T04:46Z",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nQnlsNFpRN0F5d1ViQXdVczRaVlFZS1ZHR2g1ay1ib2pkd2RpT0hjQmMyVTAtdEtHamNnRlpmbGlDWm56SEk2Y0lLZ08wV0h4NUoxUm1zY2ZjMS02RGhpbFZlTjJZY2dNcnpIdlM0SVlhbzlrT2c?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "三星電子",
+   "sym": "005930.KS",
+   "country": "韓國",
+   "industry": "半導體",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "South Korea's Samsung Electronics DS Division Suffers 1,625 Personal Data Leaks via Partner Hack; Personal Information Protection Commission Opens Probe - BigGo Finance",
+     "source": "BigGo Finance",
+     "pub_utc": "2026-12-27T13:35Z",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sd3Q1WWZYYWdac0hOX010T2Q2SGtSSy1JZFB6QmN0VkY0V2hIY25kbmwwSWN4VWt3SnhzZlo0TTJzdUg2WmN6b0xFc05IYUttdi1zeDh4bEpYTHl4dm5laE0xeVZBWjRySG1zVU9rVFBpNE5vcnc?oc=5"
+    },
+    {
+     "title": "Samsung Electronics braces for competing trades ahead of year-end dividend cutoff - Korea JoongAng Daily",
+     "source": "Korea JoongAng Daily",
+     "pub_utc": "2026-12-27T11:55Z",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMDQ1c3YtVmM3S3lyNmJzeFRoQktQUG1sTUoxQm1MeWJZQU9rMnRjZGw3c2w0YWlvYXV4NXlzYVVMN0plMFo2RHV4U2wtRWxhMGo1cm40ME5ZS25lUmR6Uk96UFN5bGJlb0d3UmZ4cEg3LTdvaTZ2LWRBRjJDeWJBenV0RkxLR1ltbkR5QVpXb050b3p2N0pBZjhGejNSNkR6VG1vem1OSzJSYU81a2RyazNZNWdoNGFOZlU4Zi1GMDIyNVFkM1E2alRnTENvdw?oc=5"
+    },
+    {
+     "title": "Samsung Electronics, SK Hynix \"Bottoming Out\"… Experts Point to January Congress, February Earnings as Rebound Triggers - BigGo Finance",
+     "source": "BigGo Finance",
+     "pub_utc": "2026-12-27T09:39Z",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtMlNHSXJXU0kzMm1RakZNM0s4blBUYl9RUnQzWWY3YnN1TGdtUDYxNVdRcHlIaGdyVVNQNkE4bUZNSnFXNFBKa1NWaUc3YTVuOTh2NzJZdm5RX1NGMVBndVIxYnZTdHJvZXlSU25zM1JnVV9WQkE?oc=5"
+    },
+    {
+     "title": "“Is Getting a Job at Samsung Electronics and SK hynix Such a Big Deal?”...Why 60% of Yonsei and Korea University Semiconductor Department Admits Declined Enrollment - 매일경제",
+     "source": "매일경제",
+     "pub_utc": "2026-12-27T09:01Z",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ob1h5VER4QTA2LU9hQWZjdWRZekQ5Wi1tTzFwam5vWHZZenV5UDJLMVdrMUgxNVFzbHZVbUROeFV2V1VvbDRObzd1dXl5dEp3MXc?oc=5"
+    },
+    {
+     "title": "“Not Buying, but Signing Up for a High-Dividend Deposit”...ETF Helps Wipe Away Tears as Samsung Electronics and SK hynix Lose Half Their Value [This Week’s ETF Pick] - 매일경제",
+     "source": "매일경제",
+     "pub_utc": "2026-12-27T08:43Z",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mZjJBVDRCY1hUVDZWTGxPVHBBTnlZSTNzN2U3eV9YY3pxT1c0eElFVFVLdWlocGMwSGMwdFJTdnpvRWUydlRuYWJaMWRoMnc?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "東京威力科創",
+   "sym": "8035.T",
+   "country": "日本",
+   "industry": "半導體設備",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Tokyo Electron stock: JPY5.088 billion equipment order lands - AD HOC NEWS",
+     "source": "AD HOC NEWS",
+     "pub_utc": "2026-12-26T09:12Z",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1lCVVlCVEZIbjlGNWhCWTY0V2FURERIUm8ydGY3WGl0TzUyOW9SQ0pzQW1uVWVGNmswUVhaZ3pyeGgxelpINHBZanJHVmltTW1XTkRwNFRwVlRNMU52ZnBHdEN6NzNVNXZ0MnR4N3dNN21FM2U5Z05oOGlZa2ROLXdyOWdjcWpUaFE4VFRzalVxa08zTFgydVgwemJtVV9YRFdLSl80YThlSW1zaEsxdzRHUkx6Q2JlWG1fTUpJRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "微軟",
+   "sym": "MSFT",
+   "country": "美國",
+   "industry": "軟體與雲端",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off - Business Insider",
+     "source": "Business Insider",
+     "pub_utc": "2026-12-27T21:44Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnZWXzdJU3F4TThhNC1DQzA5Nm5oQXVMTThJa0pCMTZfWHZrMkstREk0T19PcFloZlpIY2Y1NUZSbW9haXRXN3RMZkRZOXJ2c2toRFNMcy10c0FDZ1VrZ1ZUNmt1aGlENzQwNWlSc0p6NlNQMTBsTzZVVXF4aW1uUnJjRkRndm94VjZqaVZzN3hCODFoenNiNnJRVWRaeF8y?oc=5"
+    },
+    {
+     "title": "Copilot Cowork Lists Five Claude Models but No Microsoft MAI Models - Windows Forum",
+     "source": "Windows Forum",
+     "pub_utc": "2026-12-27T19:22Z",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQW5PNXMtZVlwWGVMY05DYmFzd0VpVjRKcHVOekYxanRBYkFkVU91OHJDcVQxVzBQTWdVNERuVnFzZGNnMzlEM3JVUGgwRzNNX1N3VmEzejk1MUUzSHBYWGRIODFnSVd4S0pZUU4xdFY3S2ViS1Bwd24tMjdVVVBZNVFkdEg1VFdmTWRqLWpjbEpQU0V3NmZraExPZ0JsbWZlc3lrV21iM1M?oc=5"
+    },
+    {
+     "title": "AI Stocks 2027 Outlook: Nvidia, Microsoft and Alphabet Face New Test - FXEmpire",
+     "source": "FXEmpire",
+     "pub_utc": "2026-12-27T19:01Z",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUk1HLVN6elNhRWY2SS1PZS00NF95dUowcHJhWVI5NkhsdGMwNDNSb0NybnYxQzBsQzN1aTNQRWI2NFBmTUpYZUdKMnRFLUFLdzZRN1NERV8tLVJDaG0zdVNwWTZQU2hlNmpGcEZnOTFIWllmTFRacFJVQmxUVkZEdVN1YjVLel9xR1ZIR29RTXg1dnZLSDRNel9CNDZLazY5ZjZaRzQ0eU96cXVUdDk3RUcyN3JwT3Ay?oc=5"
+    },
+    {
+     "title": "How to Install Microsoft Outlook On Samsung Galaxy S25 Ultra? - YouTube - Howl.link",
+     "source": "Howl.link",
+     "pub_utc": "2026-12-27T17:48Z",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5zbXc4SmFnMG1Gc0IxMEdoLUlDTjdsZHk5V3ctX1g4Ymd6V3lKRWJUdndiZ1BWQjhMTVNN?oc=5"
+    },
+    {
+     "title": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l - The Times of India",
+     "source": "The Times of India",
+     "pub_utc": "2026-12-27T17:27Z",
+     "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPeXVXa2IzNXl1aG1JLW1xRHAzUlB3bXRQRGI1VWFLV1VRanFHYVRqOVBETlVnVVJQNTNfQ09vM2JZWVJNYTNQdXlFbXNqTXZmalhRZ0lXWVRMOExqaE1jVlhjd0JCQVdxQl81YmFzeGJXbm5meUpFZXRFd056MGlnU3ZHNE90R3dueFVGVHdOcjlhZmo2ZmN4UWZYMy0xU2Y3QXhlX19kcDl0SU9zUUxiQjI2dmZFT2p6cC01bWx4dWlybHNpNFdycnkzcWRKWFhySHplOWJreTdnOERRZEQ2WkpIbzJ3VG1CbWNhNWJnenllNnFtUm96YWc3NE0zSmtSbllmdURKTnltdklPeExkdjV0TUFHLVhhV28tRVdpRXA4eng0dXkybUZfVEtMWmhuZEtNS3Z4ck53X0tObzhYRmVNU2ExOS0zUkYyYmUzOW1hUW1razZYelIwSnVXeUo2X3dEeGxIVXlhb0h5c0I1WjYtc2NERnhyVWpB0gGAA0FVX3lxTE5MaFlLcXpWdHB5eWk2cHdoNjB0Y1FfN2VNUTNzWGJwYkgxVDBXWkZMSDBreDVCTGhIUU5zMVRSVEhlWnU4NDBpam1FVnpSVVVQekxjSGVkTWtyZldMOUlOLVpQUDRlX1NqdGlxVXR0dmRNYWZRR01XMWdmSEMyTldEbVdXTHJvVFBrVnAyWTlubW8zVjJrcG9UMDgxVEY1RmlZMUR6dFB1SXhxZVNsdjE3WW5pOUU1X3RZTGFWQWhrb21RdFoxRUdscDN2MXZWMk92WklDUUV4TmlWUFk1bXVmb0hIbVNxSWgtbXJLTU5wQnh4dDFIOFlMa1VpWDF6SHpOZnk4dVdoaXkxdFpZa3kyT1psUFVtWU5nd0JoVVAtS3BWRExHXzJTcVBpNUJyTjJsX3ZnUTVHa0lDWUdmNHI5N2VmN29USjZpcE13Q19RU1VDY01odDV6RFVqWlE0OVpzamZCdm91dnVkMnFfOEczWjBkWDJiZ0ZoaGpqRmx3Sw?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "亞馬遜",
+   "sym": "AMZN",
+   "country": "美國",
+   "industry": "軟體與雲端",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Did the ads work? Amazon lets software order 14 kinds of study - PPC Land",
+     "source": "PPC Land",
+     "pub_utc": "2026-12-27T21:26Z",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTFBXa3Eyenl2azlnRVVtN0QwdFFHMlN3d0Rqclp1dnFMdEJjbkY0TGZBbklPTU9Td0ZOWjhmTV9QZXNWLXZibFJCV0pMMWRUdi1NODRmYmF0U1A3MlBTTTQwYXlZS2ZmN3J2TUtJZnZ1emFFbkg0b2M3WkNhTlhZUUwxc3Zpdw?oc=5"
+    },
+    {
+     "title": "Kindle Paperwhite deal: Just $129 in Amazon's Super Sunday sale - Mashable",
+     "source": "Mashable",
+     "pub_utc": "2026-12-27T17:53Z",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnQ4dFlQenF4czZ4eDl2clQ2MkQ1QmhDME4xajdfTjZhNExjYzRUejV3dFpnZTdMTFplb3dReGxSWXBQUUYzMEJsWU1JZ1p4VHBTX2dhRk1aU1lfY1loOVlWakVBNHhaRUhYYV9maDNvMU9jU0o2SVUwT3BwWF9VN0VJQldiZG8?oc=5"
+    },
+    {
+     "title": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission - PetaPixel",
+     "source": "PetaPixel",
+     "pub_utc": "2026-12-27T16:47Z",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX296RFlKcXFWcVNpZm1mZ0IxY3BhZVk2S3dSZTAwYUVvRzRjcHZRc2JhTE5aWVFfa0cwcG9yaF9Oc21NRVRick96b1J4UlV5TFM0djZlZXBrT0QyMzlodUJfTHU2VGRzTE4xNVZhWi1sblZ0YWxBOC1hMm15Yk5UVzNYRENybFl6RXJuUDBsbGpUOWtZb1F4MGVIMExRQm9fZTlmRzdRazdNdUZ4VDJPYW9tUnRINzRBb2pkR1BneDJUQQ?oc=5"
+    },
+    {
+     "title": "Kingston NV3 1TB dips in price in better-value Amazon SSD deal - PC Guide",
+     "source": "PC Guide",
+     "pub_utc": "2026-12-27T16:19Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWF0bXF1dGpIWjFmVWx3bThLd0JQOWhTY3cyNmZJNnMxM0JwMzQwMXdnTVQ4UUtkRVJURjRVRjMwWEhtdEduSEZrYTBDLXhSbTBJcEQ4UzBlQUdUQ2VVdENYRThCRVBsS2hUREo1d0hYN1dkYnp2STFxVTNZU1U4UXZURlY2eVk0U1dzWXBYbUpZQ1lYX3RSdg?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "甲骨文",
+   "sym": "ORCL",
+   "country": "美國",
+   "industry": "軟體與雲端",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Oracle Charts Path to $225 Billion Revenue with Accelerated Growth Strategy - Small Business Trends",
+     "source": "Small Business Trends",
+     "pub_utc": "2026-12-27T09:50Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ204eEJQRWVLOHRSaE12S2N5M0hOMXRTRW5HMlU2b193NF9iUDZhSFpYTW9NX2JIN0JhVG9WTVVNM0NjcTh4QzFObGQwSnEyNHJUWUt2X2lTUUg2Ml9hRlhKQVRSdXBXdnl5QUM1bXZuWmZYU3BvS0loUy1MWE5hLTVJdElhblRyODJwNlhFaUJVMWFlZEU1cjF5OFdYVkNDeUR5Wg?oc=5"
+    },
+    {
+     "title": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry - TIKR.com",
+     "source": "TIKR.com",
+     "pub_utc": "2026-12-27T03:51Z",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmk2UGlkQ2lvX3FmTEZrTXpNV2tqRFJMZl9EY0F3cWJYLWJCQ1RQZ2JLdXJaYlZKYTR3YzViR2UxSmxYUzhMMklqeVROTklZaGo2bW1CNGFUSXdXYzZITTk2aXJaSjU4bkNGNGMxbTkwd2dQSlJGQzFoMEdmWElkTGh2TGtLajlYcjBEWlk0ZGxYMnhmYzVhMnpPMG9OWHQ1eVM3RVh6aG9OcWFFTVZBY19Vb19RaHQ4SWNpamVyM1padG5XdENBY3hrQlNESkZoN3lN?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "CoreWeave",
+   "sym": "CRWV",
+   "country": "美國",
+   "industry": "軟體與雲端",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "CoreWeave Earnings Date 2027: No Date Yet; Was Feb. 26 - FourWeekMBA",
+     "source": "FourWeekMBA",
+     "pub_utc": "2026-12-26T19:57Z",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MWDc2M0RzUHZhYWxqN0V0TkRMNzhxNkFHT3J0SzRxMmpsNnJQZWVYclZ5RWs2d0x1Z3RDb3RsX1VaUHE0OXFNSjEtTUl0RmlDQ3l5MTBsQmJMRHZz?oc=5"
+    },
+    {
+     "title": "CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors? - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "pub_utc": "2026-12-26T15:36Z",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcmdzOUpjSk8tUmI3Z19BOEtaRTd6TXJfTnVYNmJJNERjNGkxZG4wU2I4QzdmMWhoWFpnZHFzZVkwN0tWSzNxQ3M1OS1SbnlVUl9PRFJVSDhPYkF6TkNITVdzUUZOT3BMV3FBMS1DM0VJXzZfSDNVclV6elNaaURBOGgzbnc3VkRYS0swSWU1NHh4TzkwbGpRSEFqanVjNFhoWWV0cUVjOWU5SHNzWmJGQ1I4WVl5Y0lxYmhjNklGYU9pS0t1Rm9HMUI0bHJ0SjNNVkNpcElMQlJJYmoyT2o2VDUxUmJPS1VQWG9HVnk3Nkdja2tpWGxHSm9XcV9DOG8?oc=5"
+    },
+    {
+     "title": "CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "pub_utc": "2026-12-26T15:03Z",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaGx3Y2wxbDVNSWhIY09SSHRYTThSX1VsY2ZKeklSTkwtZGJjRGZyd0NDUDlGeUJXLXpJcFJlWFpSQklra1pfaWpaM1ptTUx3em1FQURZdU5rZldvR3FjZXhYb0dDRXhZdGlkTzhfVkxVTnVzOHdEZE1QZ3NjQXVNTHJGUWRJajJLUEZiTHd5bnNTLUVyeEt3STQ4Z0tKV2hRVENTSnljdjh5Q0hoMlhiQVN5bHJLU1o1U0xfTkpoWmRxVkptWktySQ?oc=5"
+    },
+    {
+     "title": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News",
+     "source": "DD News",
+     "pub_utc": "2026-12-26T03:31Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0IxekoxZWtvQ0tXQ3I5a203dDNfVl96al82bnFlLWhIcFBxelVPMW5SMmZfMVh6Z3hjcktHT2ktaFNlUThBM3A2TW8zWUZZZXUwU0RRTzB2NXd2RHY1NTNuUGQzOXU5LS1ycXA1SjFhcmVRajY4Nk5zNTRCanJ0VXQtTHV0LUlEa3p0cUJqWDZqVnNpYjRkcFFlcFZGazRFZ2dZY0RlT1lyS2Fzc3JsX2ZKaW8?oc=5"
+    },
+    {
+     "title": "CoreWeave Closes $4.3B Investment-Grade Loan; Equity Offering Priced - scanx.trade",
+     "source": "scanx.trade",
+     "pub_utc": "2026-12-26T01:53Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmVVYndjSGh5aGFmTm5oM2VwT0h2MmJGcDdscGNvdnlMc0tJQlVRZ2RvWlFmc3MxXzFobXBrOTRXc1pDZGtEVXlvUTh0UHk2aFZSR3kxbWdCeTg0dTVLeDB0NjBMQXZIeFFnR2Ftam5LNlhpRGNkZHJZcVdlLXByck9aaXN5OW40Y0ZhS2o0eWk4ZlZ3QlZFcGVTajB2NjFMZlpoUXdKcE11WmUyZjJhQVVEOTY?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Palantir",
+   "sym": "PLTR",
+   "country": "美國",
+   "industry": "軟體與雲端",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Palantir Revenue Surges 96 Percent as Contract Growth Slows - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "pub_utc": "2026-12-27T17:36Z",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxbTN1LXp0TU9VWEFXTXBNWjdGN1JYMG1qZ3B1NUF5eVJjVUZkRHYtdVdFcGcwSlJON2ViODBIN3RtWnIyVC1QeE5KTWJPak4yQjVlWTY2bC1PbzNNN0dtN3prZjhqUQ?oc=5"
+    },
+    {
+     "title": "Palantir Reports 96 Percent Revenue Growth in Third Quarter - Peradaban.id",
+     "source": "Peradaban.id",
+     "pub_utc": "2026-12-27T17:36Z",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tRDVwMUstZE9EcWkwUDBJX1pBbkpKZkM0cnJGX3B4TjhDQWVZQTl1VEd5d0JIRDgtT21MX1hUcFZjcEhwalZTQVpiUmkyVU1ZQ2d4YzVMZk9tYmNEZXAtVktYTm1BU0xRNEMxQzln?oc=5"
+    },
+    {
+     "title": "Palantir CEO Warns AI Wealth Gap Could Trigger Public Backlash - cwibc.co.id",
+     "source": "cwibc.co.id",
+     "pub_utc": "2026-12-27T17:06Z",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VUXRxY3F1cVFHSUlNMGdIMjA2eW45NS1oUFl0VUJrTkR3U0w4b0RISXVfZmFpMjBodVpFMkpuS0dmRnY4cThmX0hEWjBXODBmMWRyeV9Zdy0?oc=5"
+    },
+    {
+     "title": "Palantir Trades at 80 Times 2027 Earnings After a Volatile Year - PrimeXBT",
+     "source": "PrimeXBT",
+     "pub_utc": "2026-12-27T14:02Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbHZoRU8xMjZUanMtUWRSYm1lTjZXM1BwSGw1ZUFCVE1DZUpjZW9XWGYyYVJFQXRqQ2EzZFpqZU13a2dBT0lmR2hBWFNvdHBrVHBKczZ6M1p3aUJNa0p6TGVoSHdrTlhUSzBpUjhOZjBwZkl4WnVOX3Z1MTRtMWdMRTh3RUJpam5RZWJLZTlNdWJoemNt?oc=5"
+    },
+    {
+     "title": "Palantir CEO Alex Karp sends strong warning to wealthy Americans - TheStreet",
+     "source": "TheStreet",
+     "pub_utc": "2026-12-26T20:07Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQno1VGkwakhxUnBhcE9peHpKY2N3ejhDU2pNYzZWdjRvRVk3aldmclVYTFZQNlc3N2N6S3JwcnozLUh2ZEJHQWRDYWdwaVNGaGlHOE1fcU1ub1RIRUlqQWhEMEZHclU2bHIzUTAzQ05NdUtObDR0RE5sNDBOUkN6WVBSdW1FYW05NjJ5bGpMMTJ5SDNpR3ZGTkFzUlNnN3c4aXhqZkJjMGxUVXpOdE9z?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Databricks",
+   "sym": null,
+   "country": "美國",
+   "industry": "軟體與雲端",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Databricks Raises $4B at a $236B Valuation as It Open-Sources Unity Ontology for AI Agents - AI Insider",
+     "source": "AI Insider",
+     "pub_utc": "2026-12-22T10:27Z",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1VPTGxfYWFzVjIwVkl0WFV1R09MdW1YeTkyYmtCWktRS1RPUHhycnQzdWVUNC14amdRMnFWTk5pamkzSTR3RU5udlM2dHcyOHlBajJBTlJTMHkycTFxVVluaUxMZTUzRkRZODRHQmlma1E5Sm5kYXVNVXRoMTdwWGFBaThJUlpwdnhscjBxLUZUYzIyVkg4eHAzYU96NHdhc2tnd0t4dWZtSUFtbDRzajNfMEIxTC1vNEpiUWhBM180d3Vv?oc=5"
+    },
+    {
+     "title": "Databricks pricing calculator: 5 tools to estimate and control Databricks costs - Flexera",
+     "source": "Flexera",
+     "pub_utc": "2026-12-22T08:00Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTGhCRlp1UW1kRXREa05KaFhkbVFDZ1p0NGZXY2EyWEVUcU8wUm5nZm11dWVzMDlIbTdmSlI1R1pzQlNRUXNOc0NpZVB4Wmg3QjhySkE2Q2VEQjRXNUJDSXg5QVFrcjN3SVU1N1MyVDE5cndv?oc=5"
+    },
+    {
+     "title": "Latham & Watkins Advises TPG in Leading Databricks’ US$4 Billion Strategic Funding Round - Legal Desire",
+     "source": "Legal Desire",
+     "pub_utc": "2026-12-22T06:04Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWJkZHI0SFh6NHBPZGdZMUpVZUwyQ3F2NUNXVEtPNFhObVo0cEFEdE5YRm9UaHRBRFM0TS1QcjBWdXpsaFZXXzJWMlVZVDdnclVGaVVUQ3JQNHd4UmhhYnlUZ3F1TkNfaVA0WHNrSXlHalhVeGdQclkxZnY0WkdjaUFIbnFabzVOeU5IZWtJdGFDV3I0dnZXc0pwc0FRdEQ4bVIwNlRDSThmT19wLUE?oc=5"
+    },
+    {
+     "title": "Databricks Is Now Worth $236 Billion. Should You Buy Palantir or Snowflake Before Its IPO? - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "pub_utc": "2026-12-21T19:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNnVSY0xVTl9KNG5yZUhXUGZhRVotQlhkRmlFbmFlRzl3STY5bm43YXlzRXNfU183blZvNGFYblJWY0VRVDEyRW1ZR0NrYWpkNURVbUpmQU5qdmV4RldwdFpiNXhnamRUdXFsOXN5SEZEVEs5ZUh2bjdRRE9JRl9zVGppRGlMQnJMRzNkb1FWaG1lU09YOFhXNThkNHcyQzhtRGtvOFVVMTdYQ3Z4RDNJMVVPUjZoUFZNOWdGZVg0MmRrQ2NlbWtCZ2hnWQ?oc=5"
+    },
+    {
+     "title": "5 Interesting Learnings from Databricks at $8 Billion in Run-Rate: 70% Growth, a $236B Valuation, and Snowflake Closing the Gap - saastr.com",
+     "source": "saastr.com",
+     "pub_utc": "2026-12-21T18:21Z",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbFNtb0FzdXRaU0xLU1lGVlg3VVVJVjlwbEczNW94cEh4RzZOWHNQZ3ltdFR6R2pGcGwyTlVjTFoxWFEyckhUVzh6LTlTMHZuWUh2Sm4zRDlYdDRaOVJHMWV5SWRDaERvbnVaYW1ERVNNMURMbTJNbVBaaS12X2s5eFZDYy04N3FScXQwaTQwOVNKbFZwSUt5eXZ4ZWpoSHpkazc5a0g2ek1mRXJaVEJET3FrelpfNmZyMlh6QzdHQUpIam9ISTh4dUdGV1hhU0JMY2pxTUVKclRmTUowbHc?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "sym": "ANT",
+   "country": "美國",
+   "industry": "AI模型",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "pub_utc": "2026-12-27T20:27Z",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5"
+    },
+    {
+     "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO - The Defiant",
+     "source": "The Defiant",
+     "pub_utc": "2026-12-27T12:07Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHJta0ZFTkVfdlU1T0JsTnYxak9yNDVYY01nLU1UWkR2YWZoWlFRdDdXRmh2UGxXOFhtNXVuZnBwZGFEdXNJRXU1ckdPLVY3OFZISmNyUzNOSFVDMzBFRFZlLVd5YWFRSDAtSGdFYTNzWE5Xbk13NlRKckNqWWt1RU54Q3JNeFV0YThsalRNQS1Xa0JYZzZmSjRqbjBmNnc?oc=5"
+    },
+    {
+     "title": "How Anthropic CEO Dario Amodei Uses Claude to Make Company Decisions - Business Insider",
+     "source": "Business Insider",
+     "pub_utc": "2026-12-27T11:14Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXpZSHBoRFdBeVdRTXdjWVhCZ2w1MmhLVFV3endONlpzZ21zSjg4anQ2YUNpRHlmaEcyLVNTdHU4T1JCTmloX3JCOEY1TWR4NUZJZGY4SHd5czVLQ29faldvMk02U184TFlvODhpZTY4WWFBSjc0eGxvYzdSeFJtREVkQ3pvX0d6cjFhNUJEWHFwQ2k0VnVRN1ByZldmMkI2SXRxLTVlcw?oc=5"
+    },
+    {
+     "title": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - Nasdaq",
+     "source": "Nasdaq",
+     "pub_utc": "2026-12-27T06:40Z",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNlZOWDJtcUxOWi1qNGV5V1lBQjZrclppcEZaZjVXN2dYYzlzTi1VZnBaUGx0WkdlZ0VqRm15RFJGRV93SGpoSVhIcUJZRGl5SHdjcFdtaEVtTVBlMVdLVXNHbDdOUHJOZHJOZmZmRmZzSmJBaHAteE5LYkNkZHJKa19venU2RlNOSWVjN3R3OHJ2dFd6TkFvOGhQUTZ5Ql9saWZuNE5hdnJ1QVVHbTZxTzI1X09haTM5QmRqSkxzUQ?oc=5"
+    },
+    {
+     "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-26T10:48Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDczNWNMak1KNFYzQWFlbzkzM1NCdnp0djFyZGhVZ2VXb2dhUjNNMDdTZVJ4TEhpZkgxSlZseUlkamFqeW5DejZxR3BoQmxNNVZCUVJSTFNXYWpOWWRCcVJjUjA1MjI5TkVndmpQYU1YOG5UWFhGNmZwUVFPazUzR29CVWI2WGNCSU1XWXpoYlhSLS1jb0hJOQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "OpenAI",
+   "sym": null,
+   "country": "美國",
+   "industry": "AI模型",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027 - WSJ",
+     "source": "WSJ",
+     "pub_utc": "2026-12-21T15:13Z",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2gzdjk1UVJDb25haHdENEFEV3U3N3ZRYkJGRzBROWVLV3JfUGs5YWRGd2NTaGJBanRSNzlENmpWclhKbHRERVdUQ1VHbjhtdHh2bEV4MlN3VG84UXc3SUpYakVOZHA3YThuR0FJQXI0ajBCZmlqeVQ1YnFnU3hiMVVlNVlSLWt0T3pQYmR3QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Perplexity",
+   "sym": null,
+   "country": "美國",
+   "industry": "AI模型",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Perplexity Pricing 2026: Plans, Limits, API Costs & Comet - Fello AI",
+     "source": "Fello AI",
+     "pub_utc": "2026-12-22T08:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rNzljbS1pV0NqMFJVMWVXUGlDdmNGMkdBdVZOcnFTNG5Zam13TVprSDNSS19VZjFDTmd6eVFpSDhadUZpdWhnWlZ4Y2dSS1hW?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "美超微",
+   "sym": "SMCI",
+   "country": "美國",
+   "industry": "硬體與AI伺服器",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Super Micro Computer, Inc. Tokenized Stock (Coinbase): Funding, Investors, Team and Key Events - CryptoRank",
+     "source": "CryptoRank",
+     "pub_utc": "2026-12-26T12:07Z",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNDJiYTkyR0xsa0NFRUQwc3BRTkg1S2QweW5WdUsxUkprLUVqSnIxX0UyTE1DWGtYN2swSGRkdjk3cmFkZ0V0TC1GMXdFb3VaanItaktNUVJqeDhLNDNoTnBmUFZ1dU9ybGpVcDZkZHNpY3dxYkFxT3VmN0VoRV8zSGdyWQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "康寧",
+   "sym": "GLW",
+   "country": "美國",
+   "industry": "硬體與AI伺服器",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027. - The Motley Fool",
+     "source": "The Motley Fool",
+     "pub_utc": "2026-12-26T03:52Z",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGt6WjRlX2k5R2dqN3BwbGtJT1lyMkJiSWR5bjB3SVFHRWxhOHc3UGFhQ1lIWkgzOWduZ2hVSWJBcjRNWFl5NWxpakdHMW94Ynp4Y09CLWpjb3RKNGNkRERVZkkwVUtpYnF1MlRBM0ZFLVNZOGhHTHJOTjB2S25RbjdMdUNkMjhFNjl5VGdHbnVOdV8wM1dPSFotM3Jab0lsZkQ1QndmNjFFaXFfcF9VYjQ5LXdCN2dX?oc=5"
+    },
+    {
+     "title": "Corning (GLW) Following AI Fiber Deals Looks Undervalued But Not Cheap - Simply Wall St",
+     "source": "Simply Wall St",
+     "pub_utc": "2026-12-26T02:09Z",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjdGNzA3ak1rcTRNVWM2SnRYN3Vqa19qMEtlR2x0bUtXbDFtMHhBRVFLUGQwaTM0a2c4TzhmeEQ3ZzkzYXQwRnpsTUVhdVJzNHl3ZXY2YjR1aHZ5Z18zcXR6RGF1VEYyWG9UNW1mNFlTLUhMV3RNcmEtN0NRT3JGRjJyYk9ZTFlPUDhUS2pDYmROQlFpaXAwUzZJcllNWW43MXlhSnN6MjNWdmVWem9tNWJfaTZvNFNGb1Jv0gHAAUFVX3lxTE1FX1FTNEd1T2wzRHpsWmtPS2lRdXc1V25iNXJsVWRkUVE4SHhPY0twM3o5NmVhZ1NDYV94Sm54VXZpQ0pQVkhsbDFDQl9kOFViS2h4dExhdm1HOGh5bEtMR1UxenZfM0ZSVXRWWVpMMzc1Q0ZfcDktRnVBNWl2MTRvREVzcnVlamFrcTlBT0QtaE1GVl85X2xDVFVLVkZSTXAxUzlPMEF2NVdzX2pPYXZsbGV3VHdpdFpSdlowdFBTUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "鴻海",
+   "sym": "2317.TW",
+   "country": "台灣",
+   "industry": "硬體與AI伺服器",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "台股上市櫃周線翻黑！五大權值靠鴻海獨撐 華芸周漲65%、信驊重挫22% - 經濟日報",
+     "source": "經濟日報",
+     "pub_utc": "2026-12-27T02:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1saUM3ZVR6NUxiTXg0a3JXR01WX2tMMDZMMEhEQjY0WHJJak1MUmxpaVp2Uk9aVC1DWllyUktpenBBcG1UTXJxSVBxRHlQemtRUS1qYlZ0SGs2Z9IBX0FVX3lxTFB5Q3ZOcHNDQW9yMnplT3M3UlZ5OGFaMlBTNlhCQzQ2MW13OUNrR2xIS1VMd0dVVHl1N3RhOHRyM3p1THdWcHR5bUlMX3V4RGJhV0xBRUVkblF6Zk9sM2I0?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "緯穎",
+   "sym": "6669.TW",
+   "country": "台灣",
+   "industry": "硬體與AI伺服器",
+   "generic": false,
+   "big_move": {
+    "pct": 8.41,
+    "date": "2026-12-24"
+   },
+   "filings": [],
+   "items": [
+    {
+     "title": "AI訂單滿手、股價卻跌了 台光電、台燿、緯穎進場時機到了？ - Newtalk新聞",
+     "source": "Newtalk新聞",
+     "pub_utc": "2026-12-27T04:48Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUSGZRREpGenZLRDJINGxnNlh1M0ViOWlXWUZVMGlnTkFSOHgzR1dJa2lyakN2MkRmbi1rUEVuVzlsNzc3QXFOd01WeG14YUREQjF6X1VtRWhMd2M?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "台達電",
+   "sym": "2308.TW",
+   "country": "台灣",
+   "industry": "硬體與AI伺服器",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "台達電第3季營收續創新高 積極因應美337調查維護權益 - 聚財網",
+     "source": "聚財網",
+     "pub_utc": "2026-12-26T14:49Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yWFpiTFNjaTdIRlM4aWRwUGhQVldHbTBaTTlYbmJoOU1ON21BcTBlc3NhakpIM2NzSzJFTk1xYThfS1FaQlc2ZkZja0k?oc=5"
+    },
+    {
+     "title": "台達電第3季獲利季減6.5% 每股賺9.04元創歷史次高 - 聚財網",
+     "source": "聚財網",
+     "pub_utc": "2026-12-26T14:21Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZYm1pakxKTlVwV051RF9lWUNvOHJyUUVhZWdmcjJ4RV9wQmJ3WjdSOWFPcnN1NGJ4WEMwc2NneVdqNl9xVXZQNTdTeUg?oc=5"
+    },
+    {
+     "title": "台達電 2308：2028 年 EPS 共識太樂觀，但市場也看得太悲觀 - vocus.cc",
+     "source": "vocus.cc",
+     "pub_utc": "2026-12-26T11:57Z",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SdEFXeGFKLUxjeHNjMmhNdmM3akVyRVdRVldVdVh2cXVtZnZOOGdzbThXX1UwNGxla2ZyRXFLUWlEbjJpc01CSXJxQXZTVkVDM1NkU2ZldnJpU1ZsX2fSAWNBVV95cUxOMGFCS0pBSnRQZnNnYUNqaldvSmxla1BEd1l4Nm1GLTFheU85Tk1JOGF6UkYxUEtEenBTNVZxbnVSUTY5OV9CQndhdk96NXJXMUZYcVNqNG9WajJudnUxVnYwRnM?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Alphabet",
+   "sym": "GOOGL",
+   "country": "美國",
+   "industry": "通訊與網路平台",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Buffett's Berkshire Holds Both Apple and Alphabet. One Is 22 Times Earnings, the Other 36. - BigGo Finance",
+     "source": "BigGo Finance",
+     "pub_utc": "2026-12-26T17:35Z",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTUZzWXRTYUNhYXczNUN3S1RPdEFUR3MySlFKVkhHNXdCeUd4UEQtMngtWEhjT0FPb2wzQXA0QjVkQ3ZLWXNjczhFdFdNdW43NlFqMk9rOEg3a0NlbEQzZXBhajNWMUd6R2hkN1RmX3k4cTJJVFE?oc=5"
+    },
+    {
+     "title": "Pair Of Derivative Complaints Target Alphabet Executives Over Alleged Antitrust Activities - Top Class Actions",
+     "source": "Top Class Actions",
+     "pub_utc": "2026-12-26T05:44Z",
+     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMjRzbFc3SVB4azdsUHBncVN5cllpZzhFbld1dzA4Ung2R0dnUWpZcnRhOFV6bElqbDJxaTgyVEVXUWhrNDd6b1RVRnBGY1huWDJVOHRSS3dtdm5JeHVQUC1OT043SExyckFmLVZzUEZudGRfTVlVSDBQRGYzYmdoOU05YmprM3JMS295Wnp5MXMzR2hjeEpKdjFUamh5bGVYTVFEblBIN2lxeEdJNkpFU1JIRUhfTU1TbmpWelpHMEdoNzROazhWT0pMX3hOMHg3WHNndmRJSkJKampudFBvSVhfbklRbDNpUURaaWlDVk1LbHl3bDhMbjZERTJpZ2o5eV9zQnd0c3VEc00ta2xHSjA4eWY5bU5RQWJRQWdWdUVpUUQwVm5v?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Meta",
+   "sym": "META",
+   "country": "美國",
+   "industry": "通訊與網路平台",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Is Meta Platforms (META) A Bargain Or Fully Priced On Earnings? - Simply Wall St",
+     "source": "Simply Wall St",
+     "pub_utc": "2026-12-26T20:11Z",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMkpCX3UtaElkdl80OWpWam9tYVBjdFR5MzllZHZpQ05IdXQyX1drcUxvZ2V4emxtRTVxUzl1WW96ZDJEVFA1T0k4UFQwWXRaaktBR2JJNWxrUmRsbFNabFp6MnFyM2JjUnJ2aV9nbDluRG9Mc3FwaTYtb0VDNGEzZ2xIYnNKTkxLM3JBUDhOZWd6djVCWjBET3JDVU5EalE2MWIzd0dHc2FEazJQLW5rWm5KRmNtT0E0RFVWQlJSVHZveVpHREFYbTJ30gHPAUFVX3lxTE1LN2VpcUFsMDBMUTI0dVlaZXFIb3JMaHhHMWdQeDhqSDVwZWRLcGlPRm94clF6R2o0N2xHS2VPa19YNEN4WEkyWUZKVDh1MXUwY1ZDUnc5aktmVFlSUV9JcGN1eEVCUFlZSjNmR0R0X05YeWNndkJ5OU9ySmJLcWNnN2NzMWtvNUJ1b1oybXpBYUF0NGE3eVNhejdkYmFCNkljV0FsYWF3azN1cnByNFYxNkstVkFFTWxBUXR6SjZ5cVVJN1d3Zm9FNXFnVll3WQ?oc=5"
+    },
+    {
+     "title": "Meta AI Answers and Publisher Traffic: What the Lawsuit Says - WeRSM",
+     "source": "WeRSM",
+     "pub_utc": "2026-12-26T18:05Z",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10NGoycVkybU5Ec25BVkJhWmlMTlJlLW5VWFo1R3ZfQS03MWZWbWllWDlGUkxpSDBWSUZaN0JpaXFzeUh5OVZtNXVibGM1TUE1NWZ3MmdGN2lkUXFsT002RmpvVmQ5WlEyZmY3cg?oc=5"
+    },
+    {
+     "title": "Meta vs Tesla Valuation: 24.9x vs 431x P/E Gap - shattered.io",
+     "source": "shattered.io",
+     "pub_utc": "2026-12-26T03:52Z",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Bd1dpd1M0NW5uSnREdlVJbUhSY29nRElBV3NPRU5QbDNGWVdpNjhFXzNzRTJRNmZHTlgxWWNraTZWYkpYV3d1TE80SjRtQ2ZlSTM4d0k3bVFqcmZvNEE2SmFSUk5MTFlpRmkxWjMtV1lVbUhnTVZBcnVB?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "軟銀集團",
+   "sym": "9984.T",
+   "country": "日本",
+   "industry": "通訊與網路平台",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Is SoftBank Group (TSE:9984) Still Trading At A Discount Or Is Its AI Story Priced In? - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-27T20:07Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZjlMRUY3NEhIaW11cWZWQ21neUdCQ2xYa1k2V0RYOG1PVVRYcUl1dDBpVlJEMnpLcHJuZFU5Q2hPNFl4MXhsaFdvbW9yeTE2NzEwaXJOQTFSSDZJTDdIdWkwNm55LVFGNm1JdzZEdjQ3UVhrWnEzckR3OEJpTWZsaks2cHdTVzZ0Z1c2TEo5WEhUZ2JZTnlLTTdn?oc=5"
+    },
+    {
+     "title": "SoftBank pauses SB Energy IPO, stalling $1.5B Nvidia share purchase - MLQ.ai",
+     "source": "MLQ.ai",
+     "pub_utc": "2026-12-27T15:32Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGlGVUc1bjdYMTdabXBmOTloUVVLa2NKNHV0TG82cENNckhReTZQX1VKc1BObVpMdnJydzQ5akNKNVlicEdaSndfR2pXOVo2dDI0bFVJeWdldk1ESkRBYmN0X1VxOWhkZTRwTjVXTXItdXY4MXhSZXlNdEtwM1d0VzEtdUZjb3Y4ZUFIRG5B?oc=5"
+    },
+    {
+     "title": "SoftBank reportedly pauses SB Energy IPO, putting Nvidia’s $1.5 billion investment on hold - International Business Times",
+     "source": "International Business Times",
+     "pub_utc": "2026-12-26T21:11Z",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DaG5OT0NVVGF2SUZuYndDa0VpalJlZFBNZUVsY000dEV6WVpEYzRmYmU0ZndtYnFqZ2RhaGhWMDR0QmxHZ005cm9LMkFvYklETjl2eFFEX1QyanFEWHVpWndLdGRQTGs?oc=5"
+    },
+    {
+     "title": "SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle - Livemint",
+     "source": "Livemint",
+     "pub_utc": "2026-12-26T11:36Z",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRjRxUERNWWhobWhibXJmUmtJSGJSLVVHSUF1T0tOODRZWTFYbVFPTXFXUFJrT0xPYjh2ektIYk9Sd0FBWFA3QnhpT2xKM1VWdmdnc1lHMHg2RF9ZTktNRFVmRHZfZXo1R2dlWklJMWFhdkF3ckthWGtrcVd5RXFKSGVWbFFrRmRZN1ZDV1p2aUIwSmZfWVJEN29tNGtvSjlYeTQzbkZwZ1ZmdklTejJMQ04xMGlDOHR4RktaNUt3VnJlY2FNWnpScmgzS05zLWo1RnZvRkxqcFhCZ9IB3wFBVV95cUxPa0RMNkRzYTVJWGFBOVFqdHZVWjVwbTRmczBvZXpENkFiQ25qYzdGTHJVYzF1RURGZkJXalRMQzBpN2RoUjZXNnBWMXhaNkMtSGVNN0RPMGFXSjNpT1hvQUZRNDQxTDc4eDR3VVJKUjlkQVZMdWxOUlpsSVlSTk5aNHkzaWdZNGdDbkVvTTJ2eXVYUEJwRGFFT09na0Q5eDNuMW90WHUySDRoWGdQRk5PNlBNdjZ4X0p6OGZNZFc5YkJQOFpLQVRLdmYyeUZPRUtBQi1PazZDMzFjNW04c0t3?oc=5"
+    },
+    {
+     "title": "SoftBank Puts SB Energy IPO on Hold Amid $500B Ohio Bet - TechnoSports Media Group",
+     "source": "TechnoSports Media Group",
+     "pub_utc": "2026-12-26T09:04Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRkRyV04zbFRDaktPcTJtOUk0aThNcWdWY0NvclQ3c2lkeU5ZVEREekZrdk9uZ2JJaVQ3b1phUFZNbGFHcDk1U0ZtME5mblhKeU5MUmlFcFN4STQwNHN2dllzeURISDJLR1NIblQwYnlzSERFWkhhX1JaTzBTOG1JSlhxNU9ZcnNZMFhBUWpKNVo?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "字節跳動",
+   "sym": null,
+   "country": "中國",
+   "industry": "通訊與網路平台",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Top Scientist Poached by ByteDance Officially Resigns: Key Updates & Industry Impact - 36Kr",
+     "source": "36Kr",
+     "pub_utc": "2026-12-26T03:03Z",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yRGxwZHNBTGJUQ0NoXzk1M1g4OVRLOXlxNk52MURQVjdRZjBmYm05Y1pCLW8xb0l4dXJuNDBIbVFlU2JRc3luT1l5SldlRVJVc2sw?oc=5"
+    },
+    {
+     "title": "ByteDance AI chief Wu Yonghui resigns weeks after CEO takes over Seed - Startup Fortune",
+     "source": "Startup Fortune",
+     "pub_utc": "2026-12-25T18:16Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjdlWWZYTE5DVE9pc0pkWjBTZmNzcVhxMDRiZktXMHpVTTBPdE1Td1EweEpYZ0xEN0Qwa1I0NVJQbzFfcDFsU09XRXloZGotOTN1OE1TZk5JeEttMXlKQ0ExREY4cVN0V1VqalpDVVZLSjh1M1pHN3FFaGJZS0ttOUk1cTZuLUVBbk1zYklJal9VTjN1LUIwSWlFYUZHdw?oc=5"
+    },
+    {
+     "title": "Former Google, DeepMind AI chief Wu Yonghui exits ByteDance weeks after CEO takes over seed unit - The News International",
+     "source": "The News International",
+     "pub_utc": "2026-12-25T15:05Z",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnI5UHBtNXBVTzY1VGhIV0hfeEpYUXhxbWVJWnpKbnlBSzdrTXpIT1lnaG5sREQ0RFJPaThpNFZBSXRSbV9kMm1namF2enpwSkpjRU1KQ1B0R3NwdkhWMGF5SkFhb2ppZFdHSW5ZUnZwSW4yN3p5Y1d3SUJYbkRTMEEtOVFFYWxCME95X1FFY1lMb25yOW5JckxueW05MC0zaEZIZUFUVTluU2JRUU1adEtJT1pzVzVRWGQzUURkMDljd3Q3SmJlVFZaQ18xbUExUU5R0gHPAUFVX3lxTE12Z1hhR056R1NBTThleGNNTTF2bWl1V3FHQldXX0ZSX3B3d3NHVHBlbE1zN2hybkwtSHlrRjdFbExSNXA3N2F5TmVxTnBKcWRUTHlDQzBJM0FEMTd4b1NmSGY0SW5JOXJsSlVqS3BJdGJlNGhjWE5ybDc0c0FvRzk2UHh3WGN3YnZSZXh6RlZLMkt0ZVRYOHltcGhzM29xTEQ2U2JqWk05djVnWkFfSU9VWTRaeVZhcmNDXzFjSVducnVrT2gwd2pqdHZLSzM4QQ?oc=5"
+    },
+    {
+     "title": "ByteDance Can Hardly Secure Exclusive Access to the Full Results of the Doubao Smartphone Stress Test - 36Kr",
+     "source": "36Kr",
+     "pub_utc": "2026-12-25T10:23Z",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ENEcybTdTdHJOZlZFN0R0a0wwM2RvVFFsbVJFZC1ZcWhYY0h0VnBmaldmX3VZLVoxeGVlbUlJWEJfRXpSTklUVEFzYWNzcm1uWDlB?oc=5"
+    },
+    {
+     "title": "ByteDance’s AI Model Chief Resigns Following Reshuffle - Caixin Global",
+     "source": "Caixin Global",
+     "pub_utc": "2026-12-25T08:23Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTVLcHRyNWNla0ozZG81WVVkQ0xjX2l4ZllKTnkxV2RKazJoS0dMZjdDczBJNlRtSF9IRjZxSlFVRDdQSDdMekpZLTF2Sk9jeFBmM1RPaXFhZ1Y1Nnl1UEVtbjJfYjY1TktYc2IwalNmaS1tczRibktrTlJzOXhaNWJhWmU3Ml9xSGhyZUZEdnF0Ym53VHJCeHBxSTU4c0RFY2ROWnJpYm1RbHVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "蘋果",
+   "sym": "AAPL",
+   "country": "美國",
+   "industry": "消費電子",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Apple Plans to Upgrade the iPhone Duo in Four Ways - MacRumors",
+     "source": "MacRumors",
+     "pub_utc": "2026-12-26T14:48Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QajVWZWJvVlpuSDZ5ZktHMW1DTHNvc2szNWptck5BQzVUM0s1YklySEhmM3NQbUxWbWc5b2RoUWVlY2RuZXZLTEVwam4wcnZ6Z0RZNndEQWpjbnR6cFFyUXhTUGlFNDl2dF9ZVi1mXzF3TFMwa1AtZDNqZUQ1RTA?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "特斯拉",
+   "sym": "TSLA",
+   "country": "美國",
+   "industry": "汽車與電池",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Ferrari's CEO Praises The Tesla Roadster: 'We Have To Keep Dreaming' - Motor1.com",
+     "source": "Motor1.com",
+     "pub_utc": "2026-12-27T08:40Z",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFT3g4S000QzVuMER3alVGTndpOTd5N0RnbjNURVpHa3VYWkVqcWpEdUxLSUthdWctX1hBOTdCRm1PUlhKZGtxQU1LbzJfbzEzeGl6eWtLUUpqVFJTb1UwUzAyYUJ2LTNweTdrRWVUQkFJTjN0TThpbUNscHA?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "豐田汽車",
+   "sym": "7203.T",
+   "country": "日本",
+   "industry": "汽車與電池",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "The Toyota Sienna Gets A Big Hybrid Upgrade For 2027 - Motor1.com",
+     "source": "Motor1.com",
+     "pub_utc": "2026-12-27T17:43Z",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81YzhiSno4b2hpdGZ6SDNTSmI5SFMteFpkX0htTk1EUks2N0hXSzREYm1BSDBkVzhSRVVRTDN0M1E1MGRQNHlOUXBvMy1MejBmUE4tNmlYQzdRaW1feWhXNjlNX3FxVWF0cXlubHlKVXZseDVjamoxWA?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "LG新能源",
+   "sym": "373220.KS",
+   "country": "韓國",
+   "industry": "汽車與電池",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "New LG HelloVision CEO Pledges to Lead AI Transformation Himself - Seoul Economic Daily",
+     "source": "Seoul Economic Daily",
+     "pub_utc": "2026-12-27T02:00Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTFxdDBicFQydnhhOHpFeDd4MFpIdzJ0QjAwX0ZOdUphNGJaOXVfNGtDVXRJdFd5Q0Q3TjlyY1ZOZl9YVHN5b29ES21jY0dxNndWUjN3Y0pjUWY3Wmp6cVpHanc2UFVVSHN4WlRqVlpsSjNJbkJBcHM5Tzh1azhHdnV5cTZqclI3SE5JaWNkcXkxd1dyMi1qQ3d0UTdfcmlD?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "比亞迪",
+   "sym": "002594.SZ",
+   "country": "中國",
+   "industry": "汽車與電池",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "BYD to raise Horizon Robotics stake with HK$390 million subscription - GlobalChinaEV",
+     "source": "GlobalChinaEV",
+     "pub_utc": "2026-12-27T13:44Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGo5MmFlMFI0aDlSV2xzVHRzbm04ZjA0ckw5TGJORmg3LTM2TDBlNUJLT1VsNDBCcXBHRUdwNlpqRmRmbWthVGx2ejBxR1AwSFFJcm43SXg5UVJlSDBuZEk0TmgyeWdMUWRqTGVZNG1jb1NqZkFLUXhZYW5POW9Id05TekNEd3p1dFlVamVTYTQ3M2tKenUxeUNCUE05ZFVHaWVndml1OWtuam14?oc=5"
+    },
+    {
+     "title": "BYD, Chinese automakers face copycat car claims as JLR, BMW raise concerns over design rights | Hindustan Times - Hindustan Times",
+     "source": "Hindustan Times",
+     "pub_utc": "2026-12-27T13:08Z",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZHdNVU9IS2RvbkQyOXg0Q2hzYjlIanJsVEllck5mdnBGRGxwY3ZfWmk4cmJWbkx6WFg1RkMzUkI3TU9ZdW9MVlJxXzdLOFVuZkQ2bW94Tl9LVDNuelpCdU9QRmRzZVFHejdTLVlVaVpvU2JQV0UtWmhVckM1VzQ0N3pZdWNSRTRiWFN2eDdIMjZSd1BlSlFmM3JjSDRLbTN4c1VNMUh6TWhTaEcxTTJWNnRzZWdvdWRRNFRaNGEyMlU2TjBkbFNNaEJKQms2bkZacGlOc000c1c3RlFmeFM2VEtROE8wSThpVVVFbkxON3ZsT1RT0gH6AUFVX3lxTE5RdE82anlqR1dYMDlDOF9OSGVRWklRVUJaRWhMTU15M1V3dEhuNTFQbVpPcFBxdUNONFloZmZmS29PaGRVc2hoS3FQSkpRREtNLTJTd0k1WkJHcGRuOG9Hb2RkY0xiNF92MmUwWjhSb1I2cG8zZlJyUHpQaWtULTVxOGxzbmxob2xhNkRpQ3p2ZV9yMm13dUtOb0NTOUFTSXFjZzRKMmxfdkNjdnFTYVdjUEU4NTVMUmhGdkhsdElzMEJBbnN4NEhMWEowd1lyUVhjMjFlcFd1RUVNU2hkMHhUdXpXM0VjRTBsTDM2TlhkdE4zRzlqSmhVUHc?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "開拓重工",
+   "sym": "CAT",
+   "country": "美國",
+   "industry": "工業航太國防",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Should Record Q3 Results Require Action From Caterpillar (CAT) Investors? - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-26T13:08Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUThnNmlmSzA5SzBOZURxOVNBR2lKSDRBc0lEY181TW5YX1k4UG9uT2NZdUpvZUM3ODJETFpFa0NMMzROcFAtU3hNM3F1YXh3d3lYUVNPYm5jOHJvYl8xNzN3SzRLdTRFUmVFT1dDZ0dDQ2tLenJWZDZvTUxQXzNTS1htdE9JWHV5eGVNT0pGVS15bi1RUERYT3dyT1B4QQ?oc=5"
+    },
+    {
+     "title": "A lawsuit alleges Caterpillar misled investors ... - Pluang",
+     "source": "Pluang",
+     "pub_utc": "2026-12-26T13:05Z",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDA5RVR6N21KaG9lRTdrZFpXVVBWN3ljOGhuT0dOZjUtejJlc1hnNjRLS0Y1YWZFOERHWkpiSE0waFA5MnJMaDdpM0NzN0xCZHN5VEQ4Ylo2RzFseUk0Vjk3WU15UkJpeGppZXFybDFPbVRGdjVRbXJEenZGNEJ5WGF5amJfcVRWV1E?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "GE航太",
+   "sym": "GE",
+   "country": "美國",
+   "industry": "工業航太國防",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "With 8 engines in Hand for AMCA prototypes, MoD moves to close delayed GE F414-INS6 deal - BusinessLine",
+     "source": "BusinessLine",
+     "pub_utc": "2026-12-27T13:56Z",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNXdieXk0dnR4bEVhMFQ3WVRJM0RjWk5rSUtUbG9JVXVXNFA3Ynd4TlZROVlvWlhfT1J6eVlLb3hDckhIbTV1TWQzeEtQTVRIaGJpVlVoMnl1TkRnSTJiNGEzaFR2MmFlZ091RWVuNWh6X3g2RUhteUZQSmdpdndvWUVQNURGektKZVpfb3ZwOFp0eGRRT2NZMFVCa0V4d2x3bXQ1VWs0UGZIWlJQRmlyMHo3Y3NlN3FJOU5ydUFXR0YxM1VKVzhabU1GZVhRSjJJdE5wVTNRaU15d1FscjZodjMxONIB6gFBVV95cUxNT0laWWNrRk9FemxKQnNvSXhaOFU3X0VWcG9BaVdBeDBseGxYUjlkSzZQbVF0b0g4UDBncFdFc2NlQngyaFU5aDRUaGc4QWlvVEpVOFR5cEtlcDRSQy1EMTBIX3hRYzdVRjJNak95MzhzcXZyeW1YU1A4MlNwUk41VmtmUFc4VmNWSEpLaU9sYjRPYVR1S0VVWnZseng2V2d3endjQ09GUm9XXzFxY1pscms1djYzSGFkVGQ2MnQxdnpQbWIzVmdHZlcwNTR6NTJiNGZrYWRsTGg2YzI0ajJDR1JQVmdkN2dGaXc?oc=5"
+    },
+    {
+     "title": "Safran To Acquire Triumph Geared Solutions For $570 Million - Pulse 2.0",
+     "source": "Pulse 2.0",
+     "pub_utc": "2026-12-26T13:47Z",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON2NQc25fVndtdnFuaGg0SGF0Z3N3WEpwTG5VaW50R2FOYnE2Z0tRTjRYME1sTElnSFJXYjlvanFHNVl6UEc0Z2RMM0NLOHdvbFZvUzRKSEViYl91RjUxR3gwdXd5ZFg4Vi1QOUc4NHNydzU0cFJaSFBqbTNnRFdlLWlUMko?oc=5"
+    },
+    {
+     "title": "GE Aerospace (NYSE:GE) Shareholders Set to Receive $0.47 Quarterly Dividend - MarketBeat",
+     "source": "MarketBeat",
+     "pub_utc": "2026-12-26T13:00Z",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRzY4c1hiTVRUQ29kajRuWGhYeTNiUnZXeWtUZmVjQktRQXVQeE81Q3gyM25rM2ozMVQ5Rld0TWhuRmtJVGRlakR3bXJScVJvcl9pSVRZY3pQbUIzYXNLaDdMWmxRdXpUM0FScmh1d3J0Yjg0UDBkdHV5WVp3dndNek81R0xWaG1hOU1Ga0pKZWlIYy16WXBLLW5oWUJxY29FVXNDb2ZmTHlibUNEOW5EZ0w3alFYT2NYcldUOWZzSVY5UXA4aUctMEZHTG5NUmM?oc=5"
+    },
+    {
+     "title": "GE Aerospace stock wins $9.5 million Navy propulsion order - AD HOC NEWS",
+     "source": "AD HOC NEWS",
+     "pub_utc": "2026-12-26T09:56Z",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVXVqMEN3QThxMkJyX0NiUDhKMDdMNGp2ZU9fRWR0dG9RU1ByRklLeUxtNEl1X09pXzRkZk9yU05KckdFMkFkTDlRQ014SXpZUTR0b3ZWN1JFdXNzT3FQUVIza3dGMWtKWGdzeVc5YmdmQVRVT29JaGw5NXc0eVJQOUlMYUFodkt3R0RaanJ2cDNIT2gzWTRub3BvYzFuaWJxT3pXZ09vcl9EX3RGODU4OUFuQ1pCZ3hkVFZpeg?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "SpaceX",
+   "sym": "SPCX",
+   "country": "美國",
+   "industry": "工業航太國防",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64% - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "pub_utc": "2026-12-27T20:55Z",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkJUQ01halZwSUhQYzVYVFlkc2UyTjBmajJ3aXVra1B6RFNScFJFaVROcVZqY25hNjNYVnp5bW1TbHpmT0xtcmhYcEQ4em5NeExjQXVfSzZ0eE9MMGhJSUMybWVuTk1GVFE4a2NhV3VYZWFyU19DcF90S1hwVzJmZGtMa3hCSUhPZEJLdlNGODJqQ2p2NWlqOHQxb3BURHR4SGJGNzlMWmlDM25rUGpNLTY1eTZhM3doMFJlTlJKRGRsdDhaQWVUTDNhSEVoUQ?oc=5"
+    },
+    {
+     "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "pub_utc": "2026-12-27T20:27Z",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5"
+    },
+    {
+     "title": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-27T09:30Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ19GUUJOVW1EVXhfQ25IWkF5cXluM1paRGkycWZmOUJpLW15SFVqX040NjQ1VWhHU0QwcHdjN3pZWEUwUzlibWQzUkhhR1pSRC03ZnVwc3JBc0YzeFRhTEh6Vzh2OElwS0I0UEVCbmFSU0hBLXF0M3VMdDZyM1I2bG1rX3VjQ3NJVktFb3BFUDZFaVQ0c1JjWHg4c3FRZw?oc=5"
+    },
+    {
+     "title": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy - The Motley Fool",
+     "source": "The Motley Fool",
+     "pub_utc": "2026-12-27T09:10Z",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnYxUkw5VXdld0xfdTNyZmlfOUhqV0J6NzNjZFZPb3NhcGUzNFBMOUduUnY2aVFDd19zNzZxU0ZBT0JMVW9iWC00ZjhPSzk1UlhqN2xSeHNSRzJKUlBTdUZqS28xaEZtdE9vMFprQ1dHN0VNUjF2MnJrdTNRTElweDYwWWRhc3VyU29NaVk2VjNhd0lfeFBhY1NCZjlVR2MtdnE0cFAyUmg0ZHdpRU5rWmNUWXZFQQ?oc=5"
+    },
+    {
+     "title": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - Nasdaq",
+     "source": "Nasdaq",
+     "pub_utc": "2026-12-27T06:40Z",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNlZOWDJtcUxOWi1qNGV5V1lBQjZrclppcEZaZjVXN2dYYzlzTi1VZnBaUGx0WkdlZ0VqRm15RFJGRV93SGpoSVhIcUJZRGl5SHdjcFdtaEVtTVBlMVdLVXNHbDdOUHJOZHJOZmZmRmZzSmJBaHAteE5LYkNkZHJKa19venU2RlNOSWVjN3R3OHJ2dFd6TkFvOGhQUTZ5Ql9saWZuNE5hdnJ1QVVHbTZxTzI1X09haTM5QmRqSkxzUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Anduril",
+   "sym": null,
+   "country": "美國",
+   "industry": "工業航太國防",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Kyle Harrison says the Pentagon lost its R&D edge, and Anduril is built to fix it - BigGo Finance",
+     "source": "BigGo Finance",
+     "pub_utc": "2026-12-27T21:10Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cGRVdEJCV05RNUowcUZRX3RPanJWM1JoaDczWHd0aHRvNjBuenVHY1E2Vi1fQ0szSWd4bDg4ZW0xN0RSTWJ3eG1sNDhvX0o0M3lIaFM3Y1FhY2M?oc=5"
+    },
+    {
+     "title": "Anduril pre-IPO perpetual opens at $137 billion implied valuation on Liquid - Crypto Briefing",
+     "source": "Crypto Briefing",
+     "pub_utc": "2026-12-23T17:34Z",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjaVZPVXdyZVh4VUtJTlJfNm1pem04SjNuUTNoYzBKemE3RWlQa0MyNG40Y0VYLVJidWxES0tTRnpyckJpOWs0ekZIZFg4X0xXV0VGNWNVbnBia3V3OUNyUE1pTHBEamVfbFgzVlNNTnpod3Q3OTFnUFE0R2Q?oc=5"
+    },
+    {
+     "title": "Viva Ventures and Armenco Acquire Anduril’s 634,000-Square-Foot Corporate Headquarters - citybiz",
+     "source": "citybiz",
+     "pub_utc": "2026-12-22T12:56Z",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObURFZE1wT1YxR0Fvbm40YkUwNXJDT3A0RlFiQ1liZGZzSm03eFZBcFVTRDBoSDlXYmZ6RkVnaVpYMERSNTV6T2dfa1ZWZmFFUVlzTkdpZ19wR1hGRS1ESzliclNxZUNwOWFVWXBSX1V3c3JFMDZYYzNvbURhdllKeVJOd0xrMUptRVo2N3dldmZfcEJ1dzhHaUYwNUdhUV82Wm11V2VkMlRuYk9FaFNXNjVrTlNiMVg3LUlJWE5pT0c?oc=5"
+    },
+    {
+     "title": "Viva Ventures and Armenco Real Estate Partners Acquire Anduril's Corporate Headquarters in Costa Mesa - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-22T12:00Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWkREdlluMDZ4Q2NpSDhkTEdscGpPMzZXVms1enZMSm9pX2lscDNOZzR3dWY0SUY1THZjNTRtVVNHaHM4SzdhZEZIbFh3aER2T0FKWGlZU3J0U09ZdzJuNTVRWUcxbmRkc2dHNHkzUUNSZjNDVC1ORXZGSnZNdWJCcEx1akFCSjVsNVM0VXh6UWlhbVFyX21xZWhrMA?oc=5"
+    },
+    {
+     "title": "Anduril IPO: Status, Valuation and What Is Known So Far - Admirals",
+     "source": "Admirals",
+     "pub_utc": "2026-12-22T08:00Z",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUJERHBEc0doNlRQdVRlU28tbmNuVktCMkZBeHpDN2w3RDdORGh1UmhLaWtXSThtbWVRODV4MDcxQWNCOHRHVVU5eS04S18tUC00bjVvQzFBbXpKeGNYTXBkUks2R1hlbi1JVlFLNzdjQjItQjhXRXpfZGdValVUdQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "三菱重工",
+   "sym": "7011.T",
+   "country": "日本",
+   "industry": "工業航太國防",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Q2 2027 Mitsubishi Heavy Industries, Ltd. Earnings Presentation Transcript - GuruFocus",
+     "source": "GuruFocus",
+     "pub_utc": "2026-12-26T06:01Z",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ET2FjekxSMVlNQy1Jd2pZNHhoUXZRM3lzc3ZldXpIaHVjb0VDMER2cWRBX1d5ZHpNcVY5Z0M3MkNFbGhGOENab3hKUkhBa05pTUZkdnRDV3FGSmtpMzBQaUQyZUJjdi1OY0ow?oc=5"
+    },
+    {
+     "title": "L&T Acquires Full Ownership of Boiler and Turbine JVs in Rs 661-Crore Mitsubishi Deal - Chemical Industry Digest",
+     "source": "Chemical Industry Digest",
+     "pub_utc": "2026-12-26T05:30Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG5nYVlCVzNOcUM0NkdOOXNDMUN2TnF4T1VSZ2c3cWtrZ2h6QVBaajFDMnpSR0k4SnBRWDl0TVdwTnpTRi1lMDh1eXNhRGVCM3k1SGZ6MUMyR0c1OGRDZ3YtR3BqWlRyOVdZUlk4aHN6eWNxZ0pkbzBkcThzOTdOcTRYU2pxTk42bjBHVVlhVEt4Y2xINWNRTkdrM1d6dkhZQVhKclRZc0NNWk56Y0FV?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "沃爾瑪",
+   "sym": "WMT",
+   "country": "美國",
+   "industry": "消費品與零售",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Greensboro Walmart reopens after bomb threat deemed not credible; investigation ongoing, police say - WXII",
+     "source": "WXII",
+     "pub_utc": "2026-12-27T15:07Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXVTbXE4cGtvQjNZZDlVNDktcE8tNHlUOW9BaXp2dS1IYUJ5bnN4TkhFWWdiQ0dwd1RzOHN3Q0VIcndULTdVcUc3WkZWQ2F5WlBURGtXTlNEX0NYWEVpWGdlaFhCTjJKSnBpQkFRVHgzWHBycEhwYkhMb0R0MXJtWG1ubWZlb1k2TVJDVEd0RjNzZkNlZ1E?oc=5"
+    },
+    {
+     "title": "Walmart’s pricing controversy is now under federal scrutiny - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-25T23:17Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDZ3Q0RPY1A1S0Z0OUdkT0xTZlBwTzJEOVB4SU5lNWVEd2x2SlNYUXpYYzh5WjI3MmZuSmR2emZ6a3NwSXI3Sjl2MmZqUEFjVEhLSUktemxoc1lIMDFubkdYMnZaOHJjNTFUenZkSVlzVVZBZnM2cHVZMTB2a00wZ2pZR0NhYnR0U0EyeDRWUnpuak1POGNoSDFZN3d4ZHM1Wm44Tg?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "統一",
+   "sym": "1216.TW",
+   "country": "台灣",
+   "industry": "消費品與零售",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "連3年賺錢又配息 2027官股挖寶24檔潛力股：統一、儒鴻、宏全入列 - 中天新聞網",
+     "source": "中天新聞網",
+     "pub_utc": "2026-12-26T09:08Z",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GTTZwaDl3QVJJc19YdmdhVlRzWnFJdkJrVHY0bjcwZ2QzLTFoRmhkUm1FNlVjcFJwemJxVkRsZVg5TU9nQkxNbFk0TDJ1OEUzTVFr?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "貴州茅台",
+   "sym": "600519.SS",
+   "country": "中國",
+   "industry": "消費品與零售",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Kweichow Moutai Accounts for More Than Half of Combined Revenue at 19 Listed Chinese Baijiu Producers - Vinetur",
+     "source": "Vinetur",
+     "pub_utc": "2026-12-26T15:16Z",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSnFjaUxtZmk0UXN0bnVrWlhhcDJGRkg1bkJXXzRQNEd2Uy16SVFVV2Ric2NjRjFtbkdCekFHVk5SeGtUNU5oa29QNTdfTWFGOWFhRjNWeWJXTzFDV2VoV0hldXczSFFBaFFIWEpWUzVPb3puVGFjc0I3bkJIcjlWankwOV80TWxwZnBQWkJBakF4N3hFcG9fZjhMZTVfOEtYSHJzdWNmRkRXSlZBLVFMUVZZa1h0WDI4a0JSSTNUQm0yRXZMNFYtTnluSkFLVUNWZ2ZLUjN4Y3JRek1xaDJZekpB0gHnAUFVX3lxTE1feG1WendXMHppcnE5TndFaTUyYlo2VnQ2RzNla2JnMkdvZk1nbFlRXzkwU2I2akFKS0YtUkRlYUJiaF9na3dacF8tZWx6UGdOQjh0WjNUanE2ZDVFZHRsa2Y1SUJnc0lSUXV5UXF1TlFORl8zYzQ0Y0ZzX0lYT1Bib3lSV0o2dGU0UHl5V25HdlF2TUhhZ095Z1p4eUNGczhvVk4wVWxJTHNNOU84ZlB3UWZUaWppV0Fhd1R0UU5JUmlmWXp6d0xCWklTTjJxZHdoNGF2ZzRSZFlaNkFuOWJ2NmhDTGRKRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "高盛",
+   "sym": "GS",
+   "country": "美國",
+   "industry": "金融",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Goldman Sachs CEO urges private equity firms to sell assets - Traders Union",
+     "source": "Traders Union",
+     "pub_utc": "2026-12-27T22:09Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZWpacGFUSzFHTUFXVmMtU3RjcFJZUDhrMzUyVjVyZGszbzhvNlBTOGg2anR1VnVFTlZCQ09LQk1BbFJyY2U5NkFWN1JvWkMza1RFb2NBZzNIbDZ5TzNGYTFKcHBwOFRyOWprOVFkdld6M0E3MEVpLTR6V2xoLVNvdXRqQmdhLTc3VmRrb1RYenRtaHNCb29iLWR6OGs5NFV3aEE?oc=5"
+    },
+    {
+     "title": "Gold Price Forecast 2027: UBS and Goldman Sachs See $4,600–$5,000 Upside on Strong Demand - FXLeaders",
+     "source": "FXLeaders",
+     "pub_utc": "2026-12-27T22:09Z",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYWRTOUdka2pjbThaaHlnRkFWX0hxbkRkcWNNZ2hReGMxcERHY2Z1OFRPMXRRbkxfR3hxNWNRQUJhMkZzZnVXd3dmNmcxN3ZlX3JGeUJONzJPdl9pV2Q3SGQxb0U0cHhPa1IybDd1WlJycG9lSE5vWTNGOHliX3cxUS1RNVI2aWJ4QnBDcjhoQnlfU0VGMjBRakpKdENlcjBRRHRfNTZNeldicHJ3TXRQZHI0LWtDcUMtRUJCMXJ5ZFVaLTJodkE?oc=5"
+    },
+    {
+     "title": "Goldman CEO Told PE to Stop Blaming the Market and Sell Already - Bloomberg.com",
+     "source": "Bloomberg.com",
+     "pub_utc": "2026-12-27T22:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnlyZ0xLQnFmUzBtTEJNVGF6R3duNUxBUWlqcGp4ZDg1ZUFMMXhiRWFZQ1M2bl92bV95Ny0tdkJLLThlaElkemo0aDBZQnZlZXlPal82ZjBoU1lYcjJSSmJST1RTTFJ5Q0h4dVh5VHR5MmtnTTBwSlN1dVMxU2lRWFAydFpwRVNaS09mOTN4bUVLU1NMSnd4X3BOUnh3Y3c5NzBub2M2alBpU25GMS1EbFlMWWYtS3c2aW5NQm5mejF3dw?oc=5"
+    },
+    {
+     "title": "How Analyst Upgrade At Goldman Sachs Has Changed Its Investment Story - Simply Wall St",
+     "source": "Simply Wall St",
+     "pub_utc": "2026-12-27T00:13Z",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOb2xvSG8xYUkzM0p3cERWUXlHd2FkU08yNnhHR3IwM0dCR0VRYTBYVFo4MzlUdDc5bFRQS3ZrMWpsQlFiT3dLU0NIQnhhUUxqUXlSSVlCbDB5XzJUTEtsajltekVEU3NwTFZiZUZuU1RsV21idmNYMnZEZHF6eXZhMmoxaFJsSldMRmMwa1RleTF1TkotVjRjNVBSYnpJUjU5RTlpRUhYWHd5MVhQY3puWTVEQlJQbnhHU1E2dEJfUjI3OGtjQkFUeHpWOHMyTjhWSEdTMjNKUnVNZG5RaXNZZjJR0gHnAUFVX3lxTE52M2dBN0hHUEd0bGNIWXhEQ3k5Z3hydTRzdVB5SEdwNWdxX3dRejN6NXV3S3VjWWJsOE1pSEktbHROU2VnVDFUZGF0ZFNJV2FiX0ZDaE91aG8tamRCczJxSmYtUXBlQlNPMmxEbjlnRzVpeWNlWjJhazlDaFZYMGRuaXFmRlhORWE5X0t0MVZkN2NOSGxIMGJGOHpDbnl1UXV4WDZuSS1kczlQeFB5QnVwamJHSXJGcF9WcDhfcVdpd3ExQ3hWMlhXLWxwUGktNUZqQ2wxalFEOUVYcXh0YXNWSkNWTDZLcw?oc=5"
+    },
+    {
+     "title": "Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-26T21:30Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDc0RVl2TUJHOXRYS2FRQ1RpU1V0VVlTRmhYZmhTekJzelc2RmJPTXBkMG5qTFdRbVAzcm9WWUJYMVd3dGhoN2NzXzhOdm16SzJJTFVZT0JVSDdDTGpqUEUwTHdVemFsdHFZdHJOUlJMZE1SNWR6Uk1sUTAyV29mUFAzQzdoZF8yMnllYV9NNUtMcFBiR1pheFpzcnNUdmNndU0yZA?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "摩根大通",
+   "sym": "JPM",
+   "country": "美國",
+   "industry": "金融",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "CrowdStrike's Zscaler Acquisition Could Broaden Security Platform, Says JPMorgan — Analysts Weigh Opportunities And Risks - Stocktwits",
+     "source": "Stocktwits",
+     "pub_utc": "2026-12-26T16:04Z",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNenhUQmtzWXRodHVKbEtNZ2NKRUgtc2FaOUs5dmJfQmZvWm5wQ0FidWk5V3p3VWE2SlBFdWRiNUtxcjU1dFFyZk1IaVctUkR1NDBIMkFCbXRDYjZnWktIU0V4Sk9PLXpTZ3hkZjZKbTc3bF9wV2JSZk1mLXo4eWxranRVTTRYcGh6UnVJcjZ2TUJhc1VSeHd5eWpMVGhBUDlxUUpxYVFaa1lBdXpFSzdPTUMzamp0dzRubUlBQV9wNU5lcmtld3FkVGkzbFcwYmdWaUNhUTUyUllDUHB2ejJHaFdrbTJwMWtRZlFfZnNzVXF4N2Y1VnZlM1FrSzlGak12S2YtckZ5Q2NJU2ZWdE1GX3VR?oc=5"
+    },
+    {
+     "title": "CRWV Stock Gets JPMorgan Upgrade Despite 'Lackluster' Share Performance, Investor Concerns Around Capital Intensity - Stocktwits",
+     "source": "Stocktwits",
+     "pub_utc": "2026-12-26T15:46Z",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPa25FbGxVSXBvZm5qYW1OOTM3VnduS21rd1JNVXFNVEZXYjlEcGt2YXlBTmQ2YkxBYmZ4WnloZGMyY3Jqdnp5ZnFLRkxoM05KQVBrdjFPbEU4YlFRNENSSnBtNjFoRTBxWTBsa3hMTlh3VlVsSXo1YzNPazdyRlowSnhWSG9QcEx3aHlvZ0xMdERFWU44LVlsdkVRdXdWdDM3a2VEQmVjLU9YUWJHd0xUS1ZRSHQyQkw2Y1ZfaUpsN2pTVmxXUGtDNHA3Z3BCMzhSYUlqRXNaQ0Rvb082N1lZYXNFcTlVS2dVdmxXSExhZml6WkNBa3FNTUZieFBUUmE1T05CSm5mZlk?oc=5"
+    },
+    {
+     "title": "JPMorgan U.S. Momentum Factor ETF Shs Cert Deposito Arg Repr 0.058823 Shs Revenue Breakdown – BCBA:JMOM - TradingView",
+     "source": "TradingView",
+     "pub_utc": "2026-12-26T12:58Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJOEFtT200X0lnb0M2RlcxcENHdHlWbENKU3M2Z3JSWFd6YWtDN1Utc0szZDZDdGRxd2xDa3d3S3VNbE05SmIydjJHaDN1blVNczBza1BEeWExbkMxVjhWVF81ejlCNjRpakFKcHdlYXB3OTZf?oc=5"
+    },
+    {
+     "title": "Key facts: NVIDIA law passes House; JPMorgan sees 65%-75% AI shipments; RTX 60 may debut - TradingView",
+     "source": "TradingView",
+     "pub_utc": "2026-12-26T08:00Z",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOFFEQ3liNUFOLUplSDAwblB0VWo4VlE0bW5HVnd1Ql9PRzY2dEJaZHR3ZlFsN0twckRTWUZzMjkzb1FKbXk4em9HRnhYM1FGQUlsNmxtMHdNTFRfaXptbnRGbXlYYzQzZUNHY0xlaG1tZ2hXOWREaUoxN3ZfZ0VORUw1b1d3VWpsSzRxbzZxVkNJSWdPSmd1bW1hR0RpamI2cHBYMlB3eUNaNVNVWjB2TERuYW1JVjV3SUR6MS02bWR6QzRkazBwR1hObXF2VERYcHR0RUN3NWE4QTZuU1E?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "Stripe",
+   "sym": null,
+   "country": "美國",
+   "industry": "金融",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Stripe Statistics: $1.9 Trillion in Volume, a $159 Billion Valuation and a Surprising Web Footprint - SQ Magazine",
+     "source": "SQ Magazine",
+     "pub_utc": "2026-12-23T03:37Z",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqZTRnMkN2aFJ1WVRNUHJSU0dJUUp3d29YNC1wb2ZNQUI4cTluNWRvbFdzSVNZcXJhaEtSLUhFbkdMRFk0OUtBeFVQWTl1MHU3QzE3Nkd3?oc=5"
+    },
+    {
+     "title": "Stripe paid €379,000 tax in Ireland in 2025 with a €225m pre-tax loss on €8.9bn of revenue - Irish Independent",
+     "source": "Irish Independent",
+     "pub_utc": "2026-12-21T12:44Z",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVDRuUk9RU0tRMHl3U1duNl9oYWJ2aDFReGFGSTNnOG55N2gyQy1hb0NGRWFBRGhkQjU4TElNTExLR1JfYmstWnFQckFJUXBvZTJDOHlzblcxMmt0OEthM3hwdWZNT2JjWFpreVN2UjNOSnFOM01nZ2pzcmNSNlBycFBLYTNmcG8tVlVpRmF6SGoxLTZBYWtxR2JhcXZ2QUt6UlJoaEN4c1ZJSERWQlVhTThNQmp6dW01NDhab29SeVBRc1l2WUMwQUJDWEM3XzVmSG9Gb3dn?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "國泰金",
+   "sym": "2882.TW",
+   "country": "台灣",
+   "industry": "金融",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "《金融股》國泰金獲利動能續強 - 富聯網",
+     "source": "富聯網",
+     "pub_utc": "2026-12-27T09:01Z",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS3EySWladTAxdDJMMThYODZBeGtoVl94ZDhtZXVselBEUGpySmgzMDZ4Q25LRjlZMS1nYlRzMjNxc2ZwdU9INzRRMnBnWXRZazBrUTFFYkNVX1lJNTN1Q0pyWHVzc3NpUnJ6UVNWdk5wSG4wV0FFNzktU3MydUVDcHZvYlkyUHN6?oc=5"
+    },
+    {
+     "title": "國泰金 獲利動能續強 - 中時新聞網",
+     "source": "中時新聞網",
+     "pub_utc": "2026-12-26T20:10Z",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlUTlObXcxRVk0QUdLUndsVnA2elFIUlJYT2J5RUhvaXpYRHN0cmZ0M3RYWHVOaDlSRXNSc0FpVm5CcUpSNDlzX1lkNWlTLVlWMGZFSllQdnlGTnRJM1RzYnhRZnRPT2t2bDZZ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "富邦金",
+   "sym": "2881.TW",
+   "country": "台灣",
+   "industry": "金融",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "金控尾牙1》獲利王富邦金大賺 旺年會席開2千桌1/9開跑 - Yahoo新聞",
+     "source": "Yahoo新聞",
+     "pub_utc": "2026-12-26T02:15Z",
+     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQdFp4cWo1YzR5azB0Z0VqUVJLNUNSZWJobnFZZGQyOTZBRXVnbzE3Y3JNamxCTWh6QmRlY21za2RSUU9pLUd5RkJsVmhrYU9qVnN3WmJfNFhaZDJXZzlERlZjLXlWZnVvNnNxQUFNQWQtZkYxd0VqRmkyMHM2dVR3SjBCV1BVNVJuVHY0ejNEZ2J3eGlnaWc3b1pPQzFWbHdyOEtPd3VPbWludktMam5DUmlJeUFadTlOaTcwZlF6bG5XQWJvYWMtbnB3YmNJcFJlUW83MHZtVFkzZUh6R0RRYXlJaXA5Nks1U3QxUDBDUXdFYzZHeVBjVk5rYWZ2ZjFYd2IzZXlCUlFWX1VSeXZaYkxYTGpUYlk3NHJPYjQ3ZFQtSlMtMWFvZk9oNUc0U2FQQW5SdjhpY2ZQQTR1TVFUenZrS09VSklMdmR2UTM5eks3N19CMm82NQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "台新新光金",
+   "sym": "2887.TW",
+   "country": "台灣",
+   "industry": "金融",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "大併購年2／台新新光金綜效驚人股價衝高 中信永豐玉山金緊跟在後 - Yahoo新聞",
+     "source": "Yahoo新聞",
+     "pub_utc": "2026-12-27T22:00Z",
+     "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQWDVEbGlnZmc0N3lqWHRzT09aRERQaXpZOUNoNHpsRG9NUmVqMWdhU1BDYWYycWQ4a2VTbUY0aUR5MF9NTUdEN3hHbWhIR0ZjWW9qVExHZFU1NWRJWmswVXJfZ3N1NEZuSU5BMlJ4aXAzazdZUE1zZ2dlNGVLdGRuZ094MW1mQnJYZjFmeTMwd1pZSm9GWXpRWHJyNTBfaHcxVzA1T1BnMXlsa19BQjAteUZUZ213T1pVQTF1S2hsajlhWGdwdk5meFdwS0Z1N2htUVY4WU1ETVh4b1JtcmRBSUVBRmtLajU5NWFzNHFXa1I3TllkOGNjVEE4ZklFbFVLZG1fNEpqSDJxYUtHU18tXzk5VlE4ZC1ZVXIwUHlWbWNPWnVCNkU4blY3TmRvb0R4LUl6dnZmUUVKRVZNS1JxeGZfVWhfcER6Ti14WnQ4TWNaNWZOVkdIQWMwZWNURk03cFlVVkotM2ZFX1luelFDcVY1U1pJSUlpYWo5TzRGVEJwNmJld0o0Q2s1dkF0RVBzYjRKalZMME9KcTB6eGtyajZkSFZyOVk?oc=5"
+    },
+    {
+     "title": "2887 台新新光金- 台新新光金下週完整大合併2027年新架構兩家金控合併成... - 股市爆料同學會 - CMoney",
+     "source": "CMoney",
+     "pub_utc": "2026-12-26T11:16Z",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nanhPekNyWGI0SzFwLVlLSmVSU3ZGbzBUeGxfcUtmeDJaYzFnYnNvSmhZY09meXFNS0pDYkxNTkY4cTdJSTlVWXBTdEw1SDNsaW1jbUg4ZUk?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "中信金",
+   "sym": "2891.TW",
+   "country": "台灣",
+   "industry": "金融",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "併購題材續發威！中信金拚銀行龍頭獲自營商狂買逾2千張奪冠「這檔晶圓代工」布局FOPLP獲喊166元目標價受矚 - Yahoo股市",
+     "source": "Yahoo股市",
+     "pub_utc": "2026-12-27T00:07Z",
+     "link": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxPcnlDeHNBWjRuYkRZbFFTaGcyNkRQV1RGNEVkaDZVZWV5QkNxVXdINXc5UmhXWDVzWjFhQUJISnRuUHF5SjBmU2djYWc4ZkZybFlOcHNmX1NxQ0tWSk9oeG10MUxkWkZPal9aaXVwOGdsVWtvR0pkQkhUYy1XLXIyVlA5b1pKU24wbkp2WkZRZVpFb29sd3hXMk0xaUZTQjV6N0d3elk3bEp1dENuOXdSRWtVNFZ0aEpRcFFGUDlTd1BfWm03bzZhd3VQM3ZVX0ZWeWtGaTBEa1ZXOEQ3WE1IdFR3UGpUUVJ4RkFoamNDRlgwS0pjSk9sTE8yUE12dHpnMDJ0NWNwTGNCWUJmSzlLdk9rWGNrd0o4cW5DM09kOWx6SEtDNTVDQ2Rady15YWlVTVBLYjNaRVdDZWN3YWRvdExBc25hV2NGVjFBU1VDU0Q5dmRnd1ZVRlgxNGpSekRxU01ULVpOaW95ODluWFlRX1UwT0phMnFsYThjZVJZa1lDaVZnS0E2NVU3VW9rUEpwbkd1UURQbVlSRGlzWkFHSlZfQ1ljOWtMMlR3WkpsSVhKTVNJSGh3NGJfUWdSc3pmb1NBb21ZVnYwOTdSN253VkdpeUdSZnM1RUEydEV3aDFTTnFEZndpdkRxRkpFZ1Q1Mm1hLWJRdllSdmhmZ1RPelVZclZ3c2NKSFlGLWZoWmZpX0dwalVQZlB5MHZ3MWJ4OW83SDdhMi0zMnJBa29SakkxWHlMT3VrQlVJUEp1YnMxeWtvWFdlWmR3STBvQmdFOHpCYzBBTXpjVExpamc2X3ZfYw?oc=5"
+    },
+    {
+     "title": "中信金併購 安泰銀行工會嚴正聲明：程序應公開透明 反對黑箱作業 - 經濟日報",
+     "source": "經濟日報",
+     "pub_utc": "2026-12-26T08:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jWk15QV96cGM4OWcwNjhJdnZIalJsdkZCQWM1UkYzaUhkejBCbkl4WlVENU1BWWtoamtEeExNTEdmMkJCV3BmM2VkN1ZrYVl1Z2NoQnc3anIyQdIBX0FVX3lxTE9haWRrUHhjMlNxOVZuYTZLVFJYdHZnMTNrLTNKWl84ZHE4OTFvM25QdjhyMEN0cl81b2czci13clZtdzYwZkV0Z1NfN0plSkV0bzJzWkdXZ1BidkplR3dV?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "KB金融",
+   "sym": "105560.KS",
+   "country": "韓國",
+   "industry": "金融",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Five Major Banks Finalize CEO Picks: 'New Faces' at KB, Shinhan and Hana; 'Stability' at Woori, NH NongHyup - 뉴스1",
+     "source": "뉴스1",
+     "pub_utc": "2026-12-26T22:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MMmtWUzZ1aXVTamtDLTYwdC1PU0RUeUplNG9MTmdPTVRnYVRraU5SRHpHbW04bGkwWVVxWWlacUtRYk1iSGxPNWVEOWVnek9YZDNFeg?oc=5"
+    },
+    {
+     "title": "KB Financial Group Nominates Seo Ki-won as Next CEO of KB Kookmin Bank - NewsworldKorea",
+     "source": "NewsworldKorea",
+     "pub_utc": "2026-12-26T06:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yTVFLQXVoaWJMTEl3TWhaVFl0X1g3Q2lBSWx1dUlUR05iZnVEc1lPbkRQai02YkFpZTRVNE9STjktT1ZDN3NzakJYc3N1Nk94UVo1aUoyY2c1QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "禮來",
+   "sym": "LLY",
+   "country": "美國",
+   "industry": "醫療",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Eli Lilly Earnings Date 2027: No Date Yet; Was Feb. 4 - FourWeekMBA",
+     "source": "FourWeekMBA",
+     "pub_utc": "2026-12-27T20:40Z",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SLTNwLW4tLTdVdl9pUnBfbmtQSmRMV3lxZUVXRDRZdWdUTl9odnNxR3dtYm1OOUlzYTdNQ1VpU29CbS1sanF6MExCX1EyUG0xMmJuRDFzM2Y0SFotUG5xNC14QQ?oc=5"
+    },
+    {
+     "title": "Eli Lilly revenue rises as obesity drug margins narrow - JournalArta",
+     "source": "JournalArta",
+     "pub_utc": "2026-12-26T13:24Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGRGazkycm1KbEVCRE1PUW0tOGhXcHdLdEtLaUZZUGZvTkEyNU1SbWNaYWduVmJjSmFuZXR4RXRZTU5saGdFWEgzOTkwdi1WRjNRQ2hzTU54MDJ6Y1hZREJKWWd5eE1Kb1lCc3NUUHR1UVBzM2tjU2ptb1NRdjVMTXlfMlF2a2gtNERoQ0JYNm9uT2lWSHF3dTRBOUQ5QWV6NEJJ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "第一三共",
+   "sym": "4568.T",
+   "country": "日本",
+   "industry": "醫療",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Q2 2027 Daiichi Sankyo Co Ltd Earnings Presentation (Japanese) Transcript - GuruFocus",
+     "source": "GuruFocus",
+     "pub_utc": "2026-12-26T04:11Z",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VVmlDblhudTluQ1NqUWttVy14aWVrVGNiNUZ0aUFjS1JINHRScHcwQXE2U2hyUExjSjJhRUxyTVoxSzhlS0dfWS1vTExVbWlXUkFxUHVXWUNCcDJVTkRBY0pVMTM0bjNKZXZkZg?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "三星生物製劑",
+   "sym": "207940.KS",
+   "country": "韓國",
+   "industry": "醫療",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Samsung Securities Tops IPO League Table for First Time - Seoul Economic Daily",
+     "source": "Seoul Economic Daily",
+     "pub_utc": "2026-12-27T07:43Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ3lxMHNrM0gzdWtKZmJuRlBqNnF2a3ZfSkRxaEt3M3F0a2VtVWJhYWdnOU1iUko5Qjg0UXg1UUdfYjUtU2RsX1BpOXFOQnBLMGtfVHF4WlpobGg4WGpHc2VVdnBmazNaaGN1UWhDdFpTbU1OUF9KUW9GeHpyTjBZT0N3X3RoTHNwV2FGbjlBUTVxQm9oQUR6cUtB?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "台塑化",
+   "sym": "6505.TW",
+   "country": "台灣",
+   "industry": "能源",
+   "generic": false,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "台塑四寶今年發出244億股利！前三季狂賺1847億 台塑化周漲近6％、配息雙居冠 - Yahoo股市",
+     "source": "Yahoo股市",
+     "pub_utc": "2026-12-26T08:58Z",
+     "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNNjd1bjJ6T1ZHRW41TEtkU01ubVlKbFRuamRQYXdnY05RLTVkZkRUUVZfcnNIYjF1MHJCRXhUUURlMXdLbEQzYWQ5NlRNcTUtRDIxbFJBcEx6TDM0eVJVVGd4cV9Hd2U4M1BSMHp2UmlHZWNaQWpQSWV1aE1kd0dqRFV2M2RmOVl3VThjV3JuVVAtZTdKc3BZQnlCQnJqUmp5WnlRNlZVdk1MaEVkeGpka3A5Nm9FM3JqOUk4WkZZSmhMbDNvd0N4RExHOVVMQkx5Yms1Q0M3Y0tzUl9CTWpmUWFFckJrdXhHYVdJQlZHSUUtbHJadXFGMkl0c0NVUzNocW90bnBpM2JyZ2l5N2dFSE9jaHg0Z2dQTG9HNVAxbWlJMXZXRzNtdE1LRG9aNUJGZFVXanY3TEk0ZHZRYjVZZGNFbkRZLTIwZ094SVJKaWYxUEIxdjJjcU5GYUZITmN1aWRHZ1BIeEw5bVNqZGZyRXNmOUgzRWU3U0R6YWhuV3g3WWF0RFlTaUxfc1ZYU1RhY0s2WWJSeGI4WTVfbE1xN1NHd0VIbHZ3VmxsSkxxSFp5NEdNeTgxTF93?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "通用：IPO prices shares",
+   "sym": null,
+   "country": null,
+   "industry": null,
+   "generic": true,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Anthropic and SpaceX Set Records, and Stock Prices Soar 460%: How 2026 Will Be Remembered in the IPO Market - Oninvest",
+     "source": "Oninvest",
+     "pub_utc": "2026-12-27T16:01Z",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaF9iNl9ZZmJaalV4ck1FYS1sSWRYWDBBbHVZNWFBeGY0NkJlU1psTkk2Wi1Vc085TjhQM3dFd1hORnF4eWJ5N3BuMkdJVVFKd3pHSlB2VVVYMWx3N0dsSV95OUtiMlpTNm82RWhBWjZxbjdzeDJLYWVLanlydWRNcThweHRULXlZSGtJU1BteEQxQjdZZEM4bmFsVlk4c095NWg5eV9DRU1mbkVxa0pMUGdqQmRiTzVvRGkwbjNsMWlsRk54TFNBbGtmS2lHRGRnREE?oc=5"
+    },
+    {
+     "title": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "pub_utc": "2026-12-26T14:22Z",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEptZHcxaXdtdkNHXzJPMnZDaER5MWZvVHAzNU9zdjhpcmc5dFFKeWFBSTZONEo4cmRCNVZ5MFRaSXFWZ0NpVzRfS1J1NWNyNzNrR0tyVjdVZXZnY282eW1xOThEWjhQV1VSdllPbDFTTGl2SHhfdWNFSzNMQngyRVBGT3F4dnFxcFhCUFdVQ1pkMGE0Vk41WGxvWktqNHZoeXBSbUR2d055a3hkUF9FXzBlMzRZbDJ6RTVBYW9MWDNXbnZQMUwwd2k5THpkMGs?oc=5"
+    },
+    {
+     "title": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-26T14:22Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkNjR2JzUF9sNWtqbXdZVVFxMl9za1dmTW84dDZTeG5iSVhudXBPMThtX0ZZZTdiblA0SUhlWTIxcmtxRnR3Z2xDSEZPX1NpTUFQQ1FmTkVLcExybmhJTVRwc2pHVjROcDFmWFZXaEZzZWVQRjdJWGdDVnBMenFSLTRBWGVueng2dXFaa1NxVUtfNjRhR0F0cXdET2U1Zw?oc=5"
+    },
+    {
+     "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-26T10:48Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDczNWNMak1KNFYzQWFlbzkzM1NCdnp0djFyZGhVZ2VXb2dhUjNNMDdTZVJ4TEhpZkgxSlZseUlkamFqeW5DejZxR3BoQmxNNVZCUVJSTFNXYWpOWWRCcVJjUjA1MjI5TkVndmpQYU1YOG5UWFhGNmZwUVFPazUzR29CVWI2WGNCSU1XWXpoYlhSLS1jb0hJOQ?oc=5"
+    },
+    {
+     "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - The Motley Fool",
+     "source": "The Motley Fool",
+     "pub_utc": "2026-12-26T10:28Z",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNalJGeXNHYXktcnJjaUdOT0t0VWNTUW93SjdRSVVhaWp0LVlmaUtQN1FIeXFqRkxuaXJHSVJueW5sSVpoVEcxX3UxdmxSUmVOYkc4cXh1SGVXRUJyVW9PR1kzdGJpVjNPMlYwRnhPS3JxRk03c1JuUlJxekEwWmVXRWZPXzlNdGxBWTZHSDBwQ0FyYmF1Z1d6UHhQQTBoSHp5ekVDcV8xT3RtbDJaUWRsOHlrVjRnRUR2U29VckY1bkRxUG5kTWlMZ1FRWTZjbUdRc3JsYVlnalB2bUpadkkwRFlnNE1PRjlkOTR2UTZ0bk8?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "通用：files for IPO",
+   "sym": null,
+   "country": null,
+   "industry": null,
+   "generic": true,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "pub_utc": "2026-12-27T01:05Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak95Y1g5UHhZWlJTMDRtZHBaeWpZMlhjVHplS2pVZ1AxTWVaT08tdVNIOFlKdnRlTVhMYjMtX2toVjM1cWp5RW1MTHZRQXBCTW5lZGVkN1pnSTJLbjkwRmZxaGZxTkJQdmdpVFg2bGZjU1VEYmFyZTQ0TWJUV2xkTGF0RmxpYU1uMWV5dnJtVlRzZUhUYUFHTA?oc=5"
+    },
+    {
+     "title": "Straive Files DRHP for ₹3,000 Crore IPO as EQT-Backed Shareholders Plan Stake Sale - Kotak Neo",
+     "source": "Kotak Neo",
+     "pub_utc": "2026-12-26T04:55Z",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2QzMndtLVNCcldGNlFuM3ZBZXlSVXQwNXN6WGxOUGFwMXgxZzZ4eFBUTmJLTWJzR3hBRkdsWTA2M25DWFo1YzlOT25kVVctSUx4ak94LVVYTFNiOTE5UG4xMHd6QXF1RHdfSDlkU29BSm1zRXBTUjZINE5mNXMzcmRUNEN1Ri00YnotWlozVm9TdF9lSWFOYWt3elZWeUthWl91Q3NFbWpWWGZxT1p6RmQ1T3BvQW8?oc=5"
+    },
+    {
+     "title": "Carlyle-Backed Quest Global Files Draft Papers With SEBI for Up to $1.16 Billion India IPO: - HedgeCo.Net",
+     "source": "HedgeCo.Net",
+     "pub_utc": "2026-12-25T15:57Z",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcm9PTFV2ZEx3b3dGVC1Oekg3QjRYTG9QTGlfY2JlSTFweXk4SFJvT21BbnVweHNaV0tOUU1CWE12WF9ydHE2Z2VJZjJEcTB4ZXFUN3hMV01qeXB2SW9yTnZ3TWtSYV9majhIT281TjN3U0Q1d1lFd1gzbXNoaklSWkFTMWp2cDlTWEJJck1MbGF1QVE1ZUVIWEtQNlVlejZUcWx1Q3YzRTQ3VnpFQnRnSHRGeXlwZXYzT0NrT3E4ZEJBUHRXT2c?oc=5"
+    },
+    {
+     "title": "Straive Files Draft Papers For Up To Rs 3,000 Cr IPO - TradingView",
+     "source": "TradingView",
+     "pub_utc": "2026-12-25T14:31Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUVBKdFZkczhyeGpBR1BFNVB0ZDRSdGQyQ254UFpPUVpES3VxaE5pLWRib2k5dElNTHVCbXo5eFJMSGlaU1dNVlhqa2JwYlJ0UnI5MUxKOEM5WXc5NUVjeVhrNkZLQUNFbkpJX2Z5Q3dHaDl0WUZkcVU4TXlpZmpTQ2tqTkZ5ZV9KcXQ0UXFPb1Y4WDFPNk9DYjZjc2pwc3VKSlRvdkNOOHV1ZlpPNFE?oc=5"
+    },
+    {
+     "title": "Singapore-Based Straive Files for India IPO Seeking Up to 30 Billion Rupees - TradingView",
+     "source": "TradingView",
+     "pub_utc": "2026-12-25T06:19Z",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUw3N1pGdmx3VmtrcmpSbTZCWkJTRXNhdWhLcHhVY0RwcjE4TmtOc1RaMVFsM0hCSGJjSEpMdWhydDEwbFU1SFgtZFh4a2FzVjlNaUtnUWpCTklkbUJmMmpfSVpkN3hzWXRxVTA3YWMtWGFVam1BUi1HZjEwMmZfdDF2WHF0YXdxeVg3ekNseWl2bUNRb2dMdDF4WVpwUjAxeEpKMlpMLTFVT2FqLVdLeWNXNXRrNnRXVFFWNXc1ZWFpTDBkS1NJUXFnQUVSWVJRVklzRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "通用：largest IPO",
+   "sym": null,
+   "country": null,
+   "industry": null,
+   "generic": true,
+   "big_move": null,
+   "filings": [],
+   "items": [
+    {
+     "title": "Record IPOs from Anthropic and SpaceX, and a 466% debut: How 2026 made IPO history - Oninvest",
+     "source": "Oninvest",
+     "pub_utc": "2026-12-27T16:01Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazVENDJOb2xTdzBoM2psQTl2RmRwY3BIN3Vkc2RBTXBDSXJKVm1vX2U1dWh3cGpmSWxMVHhKVy0xMW1ySFZIMkNaMzhNVndzMi1Nd211ak5UalVNVzVNZnRkeG5weVNGcU53d3JjX0YteGtnb2NxRzVMZzVQenhCU0dOUzNMN3JRQlNXUFJ4RnhET25ZZGxlR0F2NkIyTndka1VqTkwxNkVad0lzcF9wYg?oc=5"
+    },
+    {
+     "title": "Anthropic and SpaceX Set Records, and Stock Prices Soar 460%: How 2026 Will Be Remembered in the IPO Market - Oninvest",
+     "source": "Oninvest",
+     "pub_utc": "2026-12-27T16:01Z",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaF9iNl9ZZmJaalV4ck1FYS1sSWRYWDBBbHVZNWFBeGY0NkJlU1psTkk2Wi1Vc085TjhQM3dFd1hORnF4eWJ5N3BuMkdJVVFKd3pHSlB2VVVYMWx3N0dsSV95OUtiMlpTNm82RWhBWjZxbjdzeDJLYWVLanlydWRNcThweHRULXlZSGtJU1BteEQxQjdZZEM4bmFsVlk4c095NWg5eV9DRU1mbkVxa0pMUGdqQmRiTzVvRGkwbjNsMWlsRk54TFNBbGtmS2lHRGRnREE?oc=5"
+    },
+    {
+     "title": "Dec 26 IPO Market 2026: Biggest Listing Gains, Losses And Most Awaited Public Issues - NDTV Profit",
+     "source": "NDTV Profit",
+     "pub_utc": "2026-12-26T12:53Z",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZE9VeEFsb0o5cENnN0xscGxvOTExOUx0VGppOHpWOEhrdEtoenZUd3lHcmdQeWJFdUs0UTZZWWYtRVhkZ3R5NnludDRMbHB1bTJ2N0pmd0twZlJPWklUbWFfRmU2TWM1dC1lMHZxdGlSbzdEMWVnZGxaMzdQZzZPV2RtOXBhMWlvVGxVcGd1Y3JNMm1HaFV2dFh1enRoVS1jVXFpeDlIeDIyT1RGSHQ2Z2l1N2thNTRManhaNnZTZmEwdmpx0gHMAUFVX3lxTE1QOEgyVnZBYmFxODFjMDdseUJoOTFBSllBTkgzMzZ1RkVQV0gwSHlUcFctMU00Y0hBV3VYR3lodEV3N0w2bmFkZ0xPdHI0V3Y0RHQtdUthQlZqa1pjQklKUThiYVpHYTZ6Q0FWQWxCQ1AxTEVZMm55OW9VZEJZN0x3TUNmd3hhREd4YjF5ZUgtZnhQZnFkSXphY0x5d1JweFFUTnEwcURPNm01UjV0REpPTmhTUXBjdUlSbXRXMjFNZzdfME90TjN1OUNraQ?oc=5"
+    },
+    {
+     "title": "Yangzhou's Largest A-Share IPO Is Approaching - 36Kr",
+     "source": "36Kr",
+     "pub_utc": "2026-12-25T08:13Z",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VUVE2WDRUVVZybDlnSnRxS0FER2lMdXpkdHgwdzAxRHdtbFc5aVM2cGVycU9oc2ZnNTZ6enJybURNLVZQdDVIZnJUdGFicmFYN0dZ?oc=5"
+    },
+    {
+     "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing - 24/7 Wall St.",
+     "source": "24/7 Wall St.",
+     "pub_utc": "2026-12-24T17:43Z",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5"
+    }
+   ]
+  }
+ ],
+ "watch_quotes": {
+  "quotes": [
+   {
+    "name": "輝達",
+    "sym": "NVDA",
+    "country": "美國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 141.83,
+    "pct": 0.72,
+    "source": "daily"
+   },
+   {
+    "name": "超微",
+    "sym": "AMD",
+    "country": "美國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 481.1,
+    "pct": -1.34,
+    "source": "daily"
+   },
+   {
+    "name": "博通",
+    "sym": "AVGO",
+    "country": "美國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 398.38,
+    "pct": -0.32,
+    "source": "daily"
+   },
+   {
+    "name": "英特爾",
+    "sym": "INTC",
+    "country": "美國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 57.07,
+    "pct": -1.6,
+    "source": "daily"
+   },
+   {
+    "name": "美光",
+    "sym": "MU",
+    "country": "美國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 760.19,
+    "pct": -1.41,
+    "source": "daily"
+   },
+   {
+    "name": "Cerebras",
+    "sym": "CBRS",
+    "country": "美國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 131.31,
+    "pct": 0.78,
+    "source": "daily"
+   },
+   {
+    "name": "安謀",
+    "sym": "ARM",
+    "country": "美國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 184.79,
+    "pct": -1.5,
+    "source": "daily"
+   },
+   {
+    "name": "Marvell",
+    "sym": "MRVL",
+    "country": "美國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 160.61,
+    "pct": -2.41,
+    "source": "daily"
+   },
+   {
+    "name": "台積電",
+    "sym": "2330.TW",
+    "country": "台灣",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 2120.0,
+    "pct": 2.66,
+    "source": "daily"
+   },
+   {
+    "name": "聯發科",
+    "sym": "2454.TW",
+    "country": "台灣",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 3515.0,
+    "pct": 0.14,
+    "source": "daily"
+   },
+   {
+    "name": "日月光投控",
+    "sym": "3711.TW",
+    "country": "台灣",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 508.0,
+    "pct": 2.32,
+    "source": "daily"
+   },
+   {
+    "name": "鎧俠",
+    "sym": "285A.T",
+    "country": "日本",
+    "industry": "半導體",
+    "date": "2026-12-25",
+    "close": 8847.0,
+    "pct": -0.82,
+    "source": "daily"
+   },
+   {
+    "name": "三星電子",
+    "sym": "005930.KS",
+    "country": "韓國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 183700.0,
+    "pct": 1.6,
+    "source": "daily"
+   },
+   {
+    "name": "SK海力士",
+    "sym": "000660.KS",
+    "country": "韓國",
+    "industry": "半導體",
+    "date": "2026-12-24",
+    "close": 1178000.0,
+    "pct": 0.08,
+    "source": "daily"
+   },
+   {
+    "name": "中芯國際",
+    "sym": "688981.SS",
+    "country": "中國",
+    "industry": "半導體",
+    "date": "2026-12-25",
+    "close": 115.5,
+    "pct": 1.76,
+    "source": "daily"
+   },
+   {
+    "name": "艾司摩爾",
+    "sym": "ASML",
+    "country": "美國",
+    "industry": "半導體設備",
+    "date": "2026-12-24",
+    "close": 1344.54,
+    "pct": -1.5,
+    "source": "daily"
+   },
+   {
+    "name": "應用材料",
+    "sym": "AMAT",
+    "country": "美國",
+    "industry": "半導體設備",
+    "date": "2026-12-24",
+    "close": 297.52,
+    "pct": -1.52,
+    "source": "daily"
+   },
+   {
+    "name": "東京威力科創",
+    "sym": "8035.T",
+    "country": "日本",
+    "industry": "半導體設備",
+    "date": "2026-12-25",
+    "close": 8022.0,
+    "pct": -1.75,
+    "source": "daily"
+   },
+   {
+    "name": "愛德萬測試",
+    "sym": "6857.T",
+    "country": "日本",
+    "industry": "半導體設備",
+    "date": "2026-12-25",
+    "close": 26625.0,
+    "pct": -2.2,
+    "source": "daily"
+   },
+   {
+    "name": "微軟",
+    "sym": "MSFT",
+    "country": "美國",
+    "industry": "軟體與雲端",
+    "date": "2026-12-24",
+    "close": 466.63,
+    "pct": 1.4,
+    "source": "daily"
+   },
+   {
+    "name": "亞馬遜",
+    "sym": "AMZN",
+    "country": "美國",
+    "industry": "軟體與雲端",
+    "date": "2026-12-24",
+    "close": 274.21,
+    "pct": 0.35,
+    "source": "daily"
+   },
+   {
+    "name": "甲骨文",
+    "sym": "ORCL",
+    "country": "美國",
+    "industry": "軟體與雲端",
+    "date": "2026-12-24",
+    "close": 120.04,
+    "pct": 1.88,
+    "source": "daily"
+   },
+   {
+    "name": "CoreWeave",
+    "sym": "CRWV",
+    "country": "美國",
+    "industry": "軟體與雲端",
+    "date": "2026-12-24",
+    "close": 57.05,
+    "pct": 2.35,
+    "source": "daily"
+   },
+   {
+    "name": "Palantir",
+    "sym": "PLTR",
+    "country": "美國",
+    "industry": "軟體與雲端",
+    "date": "2026-12-24",
+    "close": 208.16,
+    "pct": 0.16,
+    "source": "daily"
+   },
+   {
+    "name": "Anthropic",
+    "sym": "ANT",
+    "country": "美國",
+    "industry": "AI模型",
+    "date": "2026-12-24",
+    "close": 157.05,
+    "pct": 2.71,
+    "source": "daily"
+   },
+   {
+    "name": "百度",
+    "sym": "BIDU",
+    "country": "中國",
+    "industry": "AI模型",
+    "date": "2026-12-24",
+    "close": 63.41,
+    "pct": 0.91,
+    "source": "daily"
+   },
+   {
+    "name": "美超微",
+    "sym": "SMCI",
+    "country": "美國",
+    "industry": "硬體與AI伺服器",
+    "date": "2026-12-24",
+    "close": 27.68,
+    "pct": 1.02,
+    "source": "daily"
+   },
+   {
+    "name": "康寧",
+    "sym": "GLW",
+    "country": "美國",
+    "industry": "硬體與AI伺服器",
+    "date": "2026-12-24",
+    "close": 107.11,
+    "pct": -1.82,
+    "source": "daily"
+   },
+   {
+    "name": "鴻海",
+    "sym": "2317.TW",
+    "country": "台灣",
+    "industry": "硬體與AI伺服器",
+    "date": "2026-12-24",
+    "close": 225.0,
+    "pct": 2.51,
+    "source": "daily"
+   },
+   {
+    "name": "廣達",
+    "sym": "2382.TW",
+    "country": "台灣",
+    "industry": "硬體與AI伺服器",
+    "date": "2026-12-24",
+    "close": 296.0,
+    "pct": 2.25,
+    "source": "daily"
+   },
+   {
+    "name": "緯穎",
+    "sym": "6669.TW",
+    "country": "台灣",
+    "industry": "硬體與AI伺服器",
+    "date": "2026-12-24",
+    "close": 1675.0,
+    "pct": 8.41,
+    "source": "daily"
+   },
+   {
+    "name": "台達電",
+    "sym": "2308.TW",
+    "country": "台灣",
+    "industry": "硬體與AI伺服器",
+    "date": "2026-12-24",
+    "close": 1035.0,
+    "pct": 4.55,
+    "source": "daily"
+   },
+   {
+    "name": "工業富聯",
+    "sym": "601138.SS",
+    "country": "中國",
+    "industry": "硬體與AI伺服器",
+    "date": "2026-12-25",
+    "close": 35.36,
+    "pct": -3.52,
+    "source": "daily"
+   },
+   {
+    "name": "Alphabet",
+    "sym": "GOOGL",
+    "country": "美國",
+    "industry": "通訊與網路平台",
+    "date": "2026-12-24",
+    "close": 292.91,
+    "pct": 1.21,
+    "source": "daily"
+   },
+   {
+    "name": "Meta",
+    "sym": "META",
+    "country": "美國",
+    "industry": "通訊與網路平台",
+    "date": "2026-12-24",
+    "close": 736.89,
+    "pct": 0.91,
+    "source": "daily"
+   },
+   {
+    "name": "中華電信",
+    "sym": "2412.TW",
+    "country": "台灣",
+    "industry": "通訊與網路平台",
+    "date": "2026-12-24",
+    "close": 170.0,
+    "pct": 0.29,
+    "source": "daily"
+   },
+   {
+    "name": "軟銀集團",
+    "sym": "9984.T",
+    "country": "日本",
+    "industry": "通訊與網路平台",
+    "date": "2026-12-25",
+    "close": 4439.0,
+    "pct": -1.73,
+    "source": "daily"
+   },
+   {
+    "name": "Naver",
+    "sym": "035420.KS",
+    "country": "韓國",
+    "industry": "通訊與網路平台",
+    "date": "2026-12-24",
+    "close": 158500.0,
+    "pct": 1.08,
+    "source": "daily"
+   },
+   {
+    "name": "蘋果",
+    "sym": "AAPL",
+    "country": "美國",
+    "industry": "消費電子",
+    "date": "2026-12-24",
+    "close": 345.67,
+    "pct": 0.95,
+    "source": "daily"
+   },
+   {
+    "name": "索尼",
+    "sym": "6758.T",
+    "country": "日本",
+    "industry": "消費電子",
+    "date": "2026-12-25",
+    "close": 4261.0,
+    "pct": -0.02,
+    "source": "daily"
+   },
+   {
+    "name": "特斯拉",
+    "sym": "TSLA",
+    "country": "美國",
+    "industry": "汽車與電池",
+    "date": "2026-12-24",
+    "close": 393.52,
+    "pct": -0.13,
+    "source": "daily"
+   },
+   {
+    "name": "豐田汽車",
+    "sym": "7203.T",
+    "country": "日本",
+    "industry": "汽車與電池",
+    "date": "2026-12-25",
+    "close": 3540.0,
+    "pct": -0.31,
+    "source": "daily"
+   },
+   {
+    "name": "現代汽車",
+    "sym": "005380.KS",
+    "country": "韓國",
+    "industry": "汽車與電池",
+    "date": "2026-12-24",
+    "close": 326500.0,
+    "pct": 3.16,
+    "source": "daily"
+   },
+   {
+    "name": "LG新能源",
+    "sym": "373220.KS",
+    "country": "韓國",
+    "industry": "汽車與電池",
+    "date": "2026-12-24",
+    "close": 338500.0,
+    "pct": -3.15,
+    "source": "daily"
+   },
+   {
+    "name": "比亞迪",
+    "sym": "002594.SZ",
+    "country": "中國",
+    "industry": "汽車與電池",
+    "date": "2026-12-25",
+    "close": 74.7,
+    "pct": 0.62,
+    "source": "daily"
+   },
+   {
+    "name": "寧德時代",
+    "sym": "300750.SZ",
+    "country": "中國",
+    "industry": "汽車與電池",
+    "date": "2026-12-25",
+    "close": 206.4,
+    "pct": -0.0,
+    "source": "daily"
+   },
+   {
+    "name": "開拓重工",
+    "sym": "CAT",
+    "country": "美國",
+    "industry": "工業航太國防",
+    "date": "2026-12-24",
+    "close": 588.78,
+    "pct": 0.41,
+    "source": "daily"
+   },
+   {
+    "name": "GE航太",
+    "sym": "GE",
+    "country": "美國",
+    "industry": "工業航太國防",
+    "date": "2026-12-24",
+    "close": 360.12,
+    "pct": 1.14,
+    "source": "daily"
+   },
+   {
+    "name": "SpaceX",
+    "sym": "SPCX",
+    "country": "美國",
+    "industry": "工業航太國防",
+    "date": "2026-12-24",
+    "close": 155.15,
+    "pct": 0.15,
+    "source": "daily"
+   },
+   {
+    "name": "三菱重工",
+    "sym": "7011.T",
+    "country": "日本",
+    "industry": "工業航太國防",
+    "date": "2026-12-25",
+    "close": 3383.0,
+    "pct": -2.0,
+    "source": "daily"
+   },
+   {
+    "name": "日立",
+    "sym": "6501.T",
+    "country": "日本",
+    "industry": "工業航太國防",
+    "date": "2026-12-25",
+    "close": 5897.0,
+    "pct": 0.34,
+    "source": "daily"
+   },
+   {
+    "name": "韓華航太",
+    "sym": "012450.KS",
+    "country": "韓國",
+    "industry": "工業航太國防",
+    "date": "2026-12-24",
+    "close": 737000.0,
+    "pct": -0.67,
+    "source": "daily"
+   },
+   {
+    "name": "沃爾瑪",
+    "sym": "WMT",
+    "country": "美國",
+    "industry": "消費品與零售",
+    "date": "2026-12-24",
+    "close": 124.71,
+    "pct": 1.1,
+    "source": "daily"
+   },
+   {
+    "name": "統一",
+    "sym": "1216.TW",
+    "country": "台灣",
+    "industry": "消費品與零售",
+    "date": "2026-12-24",
+    "close": 77.0,
+    "pct": 0.0,
+    "source": "daily"
+   },
+   {
+    "name": "迅銷",
+    "sym": "9983.T",
+    "country": "日本",
+    "industry": "消費品與零售",
+    "date": "2026-12-25",
+    "close": 76420.0,
+    "pct": 0.49,
+    "source": "daily"
+   },
+   {
+    "name": "貴州茅台",
+    "sym": "600519.SS",
+    "country": "中國",
+    "industry": "消費品與零售",
+    "date": "2026-12-25",
+    "close": 1531.49,
+    "pct": 0.31,
+    "source": "daily"
+   },
+   {
+    "name": "高盛",
+    "sym": "GS",
+    "country": "美國",
+    "industry": "金融",
+    "date": "2026-12-24",
+    "close": 819.19,
+    "pct": 0.44,
+    "source": "daily"
+   },
+   {
+    "name": "摩根大通",
+    "sym": "JPM",
+    "country": "美國",
+    "industry": "金融",
+    "date": "2026-12-24",
+    "close": 311.5,
+    "pct": 0.81,
+    "source": "daily"
+   },
+   {
+    "name": "國泰金",
+    "sym": "2882.TW",
+    "country": "台灣",
+    "industry": "金融",
+    "date": "2026-12-24",
+    "close": 95.5,
+    "pct": 1.38,
+    "source": "daily"
+   },
+   {
+    "name": "富邦金",
+    "sym": "2881.TW",
+    "country": "台灣",
+    "industry": "金融",
+    "date": "2026-12-24",
+    "close": 124.5,
+    "pct": -0.8,
+    "source": "daily"
+   },
+   {
+    "name": "凱基金",
+    "sym": "2883.TW",
+    "country": "台灣",
+    "industry": "金融",
+    "date": "2026-12-24",
+    "close": 28.65,
+    "pct": 2.14,
+    "source": "daily"
+   },
+   {
+    "name": "台新新光金",
+    "sym": "2887.TW",
+    "country": "台灣",
+    "industry": "金融",
+    "date": "2026-12-24",
+    "close": 32.1,
+    "pct": 2.07,
+    "source": "daily"
+   },
+   {
+    "name": "中信金",
+    "sym": "2891.TW",
+    "country": "台灣",
+    "industry": "金融",
+    "date": "2026-12-24",
+    "close": 56.4,
+    "pct": 2.17,
+    "source": "daily"
+   },
+   {
+    "name": "三菱日聯金融",
+    "sym": "8306.T",
+    "country": "日本",
+    "industry": "金融",
+    "date": "2026-12-25",
+    "close": 3040.0,
+    "pct": -0.69,
+    "source": "daily"
+   },
+   {
+    "name": "KB金融",
+    "sym": "105560.KS",
+    "country": "韓國",
+    "industry": "金融",
+    "date": "2026-12-24",
+    "close": 143500.0,
+    "pct": 0.56,
+    "source": "daily"
+   },
+   {
+    "name": "工商銀行",
+    "sym": "601398.SS",
+    "country": "中國",
+    "industry": "金融",
+    "date": "2026-12-25",
+    "close": 8.96,
+    "pct": 1.47,
+    "source": "daily"
+   },
+   {
+    "name": "禮來",
+    "sym": "LLY",
+    "country": "美國",
+    "industry": "醫療",
+    "date": "2026-12-24",
+    "close": 1349.81,
+    "pct": 1.55,
+    "source": "daily"
+   },
+   {
+    "name": "第一三共",
+    "sym": "4568.T",
+    "country": "日本",
+    "industry": "醫療",
+    "date": "2026-12-25",
+    "close": 3025.0,
+    "pct": -1.21,
+    "source": "daily"
+   },
+   {
+    "name": "三星生物製劑",
+    "sym": "207940.KS",
+    "country": "韓國",
+    "industry": "醫療",
+    "date": "2026-12-24",
+    "close": 1426000.0,
+    "pct": -0.97,
+    "source": "daily"
+   },
+   {
+    "name": "恆瑞醫藥",
+    "sym": "600276.SS",
+    "country": "中國",
+    "industry": "醫療",
+    "date": "2026-12-25",
+    "close": 43.22,
+    "pct": -1.5,
+    "source": "daily"
+   },
+   {
+    "name": "埃克森美孚",
+    "sym": "XOM",
+    "country": "美國",
+    "industry": "能源",
+    "date": "2026-12-24",
+    "close": 160.16,
+    "pct": 0.62,
+    "source": "daily"
+   },
+   {
+    "name": "台塑化",
+    "sym": "6505.TW",
+    "country": "台灣",
+    "industry": "能源",
+    "date": "2026-12-24",
+    "close": 76.6,
+    "pct": 2.13,
+    "source": "daily"
+   },
+   {
+    "name": "中國石油",
+    "sym": "601857.SS",
+    "country": "中國",
+    "industry": "能源",
+    "date": "2026-12-25",
+    "close": 12.66,
+    "pct": 1.2,
+    "source": "daily"
+   }
+  ],
+  "no_quote": [],
+  "big_move_pct": 5.0
+ },
+ "fixed_events": []
+}
